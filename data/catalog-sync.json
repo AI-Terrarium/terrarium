@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_batch_id": "b2d72987-1797-4012-8600-d86375ef86f5",
-  "source_hf_revision": "ac60268aa995c38ceafef86e3e1e2683d76fd7ac",
+  "source_batch_id": "78a69140-2364-4137-a716-45de68acc9b0",
+  "source_hf_revision": "58ab3368a5ce3c85dcbdeb8fa1d7bc202a88c301",
   "catalog_sha256": "b9dc214059bbf60bdea266d529905565c0b3b8ed820fdad3bc0627260ab7dbfd",
   "source_catalog_sha256": "b9dc214059bbf60bdea266d529905565c0b3b8ed820fdad3bc0627260ab7dbfd",
   "catalog_updated_at": "2026-11-30T01:28:54.857443+00:00",
