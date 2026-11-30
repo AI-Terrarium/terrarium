@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "source_batch_id": "8997b189-2ddc-46c1-997c-cb04d77d4530",
-  "source_hf_revision": "d9f51c9a2126e9d10fbe26b51683c2c0e03a0c56",
-  "catalog_sha256": "d09d34f0fc8ac5afd194b65c3a75d9778f78b93251cbe39a32b18f9ceb3471bc",
-  "source_catalog_sha256": "d09d34f0fc8ac5afd194b65c3a75d9778f78b93251cbe39a32b18f9ceb3471bc",
-  "catalog_updated_at": "2026-11-29T17:29:56.636852+00:00",
+  "source_batch_id": "b2d72987-1797-4012-8600-d86375ef86f5",
+  "source_hf_revision": "ac60268aa995c38ceafef86e3e1e2683d76fd7ac",
+  "catalog_sha256": "b9dc214059bbf60bdea266d529905565c0b3b8ed820fdad3bc0627260ab7dbfd",
+  "source_catalog_sha256": "b9dc214059bbf60bdea266d529905565c0b3b8ed820fdad3bc0627260ab7dbfd",
+  "catalog_updated_at": "2026-11-30T01:28:54.857443+00:00",
   "interval_hours": 8,
   "status": "ready",
   "conflicts": []
