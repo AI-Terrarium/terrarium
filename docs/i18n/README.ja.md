@@ -16,7 +16,7 @@
 <p align="center"><a href="#trending">人気</a> · <a href="#latest">新着</a> · <a href="#contents">目次</a></p>
 
 <!-- SHOWCASE:START -->
-<p align="center"><b>1080</b> 収録項目 · <b>6</b> カテゴリー · <b>987</b> ソース公開 · <b>425</b> ソースアーカイブ<br><sub>カタログのデータ：2026-12-01</sub></p>
+<p align="center"><b>1081</b> 収録項目 · <b>6</b> カテゴリー · <b>988</b> ソース公開 · <b>425</b> ソースアーカイブ<br><sub>カタログのデータ：2026-12-01</sub></p>
 
 <a name="trending"></a>
 
@@ -24,7 +24,7 @@
 
 <p align="center"><a href="#showcase-links"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/showcase.webp"><img src="../../assets/showcase.gif" width="100%" alt="Terrarium · 人気"></picture></a></p>
 
-<p align="center"><sub>人気データ更新：2026-11-30 09:39 UTC · 8 時間ごとに更新予定</sub></p>
+<p align="center"><sub>人気データ更新：2026-11-30 09:39 UTC · 12 時間以上前のスナップショット · 8 時間ごとに更新予定</sub></p>
 
 <a name="showcase-links"></a>
 
@@ -74,7 +74,7 @@
 
 <tr>
 
-<td width="33.33%"><b><a href="#contents-games">🎮 ゲーム</a> · 620</b><br><sub>544 ソース公開 · 190 ソースアーカイブ</sub></td>
+<td width="33.33%"><b><a href="#contents-games">🎮 ゲーム</a> · 621</b><br><sub>545 ソース公開 · 190 ソースアーカイブ</sub></td>
 
 <td width="33.33%"><b><a href="#contents-scenes">🌍 ワールドとシーン</a> · 211</b><br><sub>203 ソース公開 · 94 ソースアーカイブ</sub></td>
 
@@ -96,11 +96,11 @@
 
 <a name="contents-games"></a>
 
-### 🎮 ゲーム · 620
+### 🎮 ゲーム · 621
 
 シューティング、レース、フライト、パズルなど多彩なゲーム。
 
-<p><a href="../../games/README.ja.md#genre-shooter">シューティング</a> <b>111</b> · <a href="../../games/README.ja.md#genre-action-and-combat">アクション・戦闘</a> <b>57</b> · <a href="../../games/README.ja.md#genre-platformer-and-runner">プラットフォーマー・ランナー</a> <b>38</b> · <a href="../../games/README.ja.md#genre-racing-and-driving">レース・ドライブ</a> <b>75</b> · <a href="../../games/README.ja.md#genre-flight">フライト</a> <b>28</b> · <a href="../../games/README.ja.md#genre-sports">スポーツ</a> <b>15</b> · <a href="../../games/README.ja.md#genre-adventure-and-exploration">アドベンチャー・探索</a> <b>77</b> · <a href="../../games/README.ja.md#genre-puzzle">パズル</a> <b>23</b> · <a href="../../games/README.ja.md#genre-strategy-and-management">戦略・経営</a> <b>47</b> · <a href="../../games/README.ja.md#genre-sandbox">サンドボックス</a> <b>27</b> · <a href="../../games/README.ja.md#genre-casual-and-arcade">カジュアル・アーケード</a> <b>35</b> · <a href="../../games/README.ja.md#genre-interactive-story">インタラクティブストーリー</a> <b>3</b> · <a href="../../games/README.ja.md#genre-simulation-and-visualization">シミュレーション・可視化</a> <b>4</b> · <a href="../../games/README.ja.md#genre-other-games">その他</a> <b>80</b></p>
+<p><a href="../../games/README.ja.md#genre-shooter">シューティング</a> <b>111</b> · <a href="../../games/README.ja.md#genre-action-and-combat">アクション・戦闘</a> <b>57</b> · <a href="../../games/README.ja.md#genre-platformer-and-runner">プラットフォーマー・ランナー</a> <b>38</b> · <a href="../../games/README.ja.md#genre-racing-and-driving">レース・ドライブ</a> <b>75</b> · <a href="../../games/README.ja.md#genre-flight">フライト</a> <b>28</b> · <a href="../../games/README.ja.md#genre-sports">スポーツ</a> <b>15</b> · <a href="../../games/README.ja.md#genre-adventure-and-exploration">アドベンチャー・探索</a> <b>77</b> · <a href="../../games/README.ja.md#genre-puzzle">パズル</a> <b>23</b> · <a href="../../games/README.ja.md#genre-strategy-and-management">戦略・経営</a> <b>47</b> · <a href="../../games/README.ja.md#genre-sandbox">サンドボックス</a> <b>27</b> · <a href="../../games/README.ja.md#genre-casual-and-arcade">カジュアル・アーケード</a> <b>35</b> · <a href="../../games/README.ja.md#genre-interactive-story">インタラクティブストーリー</a> <b>3</b> · <a href="../../games/README.ja.md#genre-simulation-and-visualization">シミュレーション・可視化</a> <b>4</b> · <a href="../../games/README.ja.md#genre-other-games">その他</a> <b>81</b></p>
 
 <table>
 <tr>
@@ -110,7 +110,7 @@
 </tr>
 </table>
 
-<p><b><a href="../../games/README.ja.md">全 620 件を見る →</a></b> · <a href="#contents">↑ 目次</a></p>
+<p><b><a href="../../games/README.ja.md">全 621 件を見る →</a></b> · <a href="#contents">↑ 目次</a></p>
 
 <a name="contents-scenes"></a>
 

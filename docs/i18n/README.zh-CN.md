@@ -16,7 +16,7 @@
 <p align="center"><a href="#trending">最热</a> · <a href="#latest">最新</a> · <a href="#contents">目录</a></p>
 
 <!-- SHOWCASE:START -->
-<p align="center"><b>1080</b> 收录条目 · <b>6</b> 创作类别 · <b>987</b> 公开代码 · <b>425</b> 源码归档<br><sub>目录数据：2026-12-01</sub></p>
+<p align="center"><b>1081</b> 收录条目 · <b>6</b> 创作类别 · <b>988</b> 公开代码 · <b>425</b> 源码归档<br><sub>目录数据：2026-12-01</sub></p>
 
 <a name="trending"></a>
 
@@ -24,7 +24,7 @@
 
 <p align="center"><a href="#showcase-links"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/showcase.webp"><img src="../../assets/showcase.gif" width="100%" alt="Terrarium · 最热"></picture></a></p>
 
-<p align="center"><sub>热度同步：2026-11-30 09:39 UTC · 计划每 8 小时刷新</sub></p>
+<p align="center"><sub>热度同步：2026-11-30 09:39 UTC · 快照已超过 12 小时 · 计划每 8 小时刷新</sub></p>
 
 <a name="showcase-links"></a>
 
@@ -74,7 +74,7 @@
 
 <tr>
 
-<td width="33.33%"><b><a href="#contents-games">🎮 游戏</a> · 620</b><br><sub>544 公开代码 · 190 源码归档</sub></td>
+<td width="33.33%"><b><a href="#contents-games">🎮 游戏</a> · 621</b><br><sub>545 公开代码 · 190 源码归档</sub></td>
 
 <td width="33.33%"><b><a href="#contents-scenes">🌍 世界与场景</a> · 211</b><br><sub>203 公开代码 · 94 源码归档</sub></td>
 
@@ -96,11 +96,11 @@
 
 <a name="contents-games"></a>
 
-### 🎮 游戏 · 620
+### 🎮 游戏 · 621
 
 从射击、竞速与飞行，到冒险、解谜和沙盒。
 
-<p><a href="../../games/README.zh-CN.md#genre-shooter">射击</a> <b>111</b> · <a href="../../games/README.zh-CN.md#genre-action-and-combat">动作与战斗</a> <b>57</b> · <a href="../../games/README.zh-CN.md#genre-platformer-and-runner">平台跳跃与跑酷</a> <b>38</b> · <a href="../../games/README.zh-CN.md#genre-racing-and-driving">竞速与驾驶</a> <b>75</b> · <a href="../../games/README.zh-CN.md#genre-flight">飞行</a> <b>28</b> · <a href="../../games/README.zh-CN.md#genre-sports">体育</a> <b>15</b> · <a href="../../games/README.zh-CN.md#genre-adventure-and-exploration">冒险与探索</a> <b>77</b> · <a href="../../games/README.zh-CN.md#genre-puzzle">解谜</a> <b>23</b> · <a href="../../games/README.zh-CN.md#genre-strategy-and-management">策略与经营</a> <b>47</b> · <a href="../../games/README.zh-CN.md#genre-sandbox">沙盒</a> <b>27</b> · <a href="../../games/README.zh-CN.md#genre-casual-and-arcade">休闲与街机</a> <b>35</b> · <a href="../../games/README.zh-CN.md#genre-interactive-story">互动叙事</a> <b>3</b> · <a href="../../games/README.zh-CN.md#genre-simulation-and-visualization">模拟与可视化</a> <b>4</b> · <a href="../../games/README.zh-CN.md#genre-other-games">其他游戏</a> <b>80</b></p>
+<p><a href="../../games/README.zh-CN.md#genre-shooter">射击</a> <b>111</b> · <a href="../../games/README.zh-CN.md#genre-action-and-combat">动作与战斗</a> <b>57</b> · <a href="../../games/README.zh-CN.md#genre-platformer-and-runner">平台跳跃与跑酷</a> <b>38</b> · <a href="../../games/README.zh-CN.md#genre-racing-and-driving">竞速与驾驶</a> <b>75</b> · <a href="../../games/README.zh-CN.md#genre-flight">飞行</a> <b>28</b> · <a href="../../games/README.zh-CN.md#genre-sports">体育</a> <b>15</b> · <a href="../../games/README.zh-CN.md#genre-adventure-and-exploration">冒险与探索</a> <b>77</b> · <a href="../../games/README.zh-CN.md#genre-puzzle">解谜</a> <b>23</b> · <a href="../../games/README.zh-CN.md#genre-strategy-and-management">策略与经营</a> <b>47</b> · <a href="../../games/README.zh-CN.md#genre-sandbox">沙盒</a> <b>27</b> · <a href="../../games/README.zh-CN.md#genre-casual-and-arcade">休闲与街机</a> <b>35</b> · <a href="../../games/README.zh-CN.md#genre-interactive-story">互动叙事</a> <b>3</b> · <a href="../../games/README.zh-CN.md#genre-simulation-and-visualization">模拟与可视化</a> <b>4</b> · <a href="../../games/README.zh-CN.md#genre-other-games">其他游戏</a> <b>81</b></p>
 
 <table>
 <tr>
@@ -110,7 +110,7 @@
 </tr>
 </table>
 
-<p><b><a href="../../games/README.zh-CN.md">浏览全部 620 个条目 →</a></b> · <a href="#contents">↑ 目录</a></p>
+<p><b><a href="../../games/README.zh-CN.md">浏览全部 621 个条目 →</a></b> · <a href="#contents">↑ 目录</a></p>
 
 <a name="contents-scenes"></a>
 
