@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:13:16Z",
+  "updated_at": "2026-12-04T23:43:13Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1ByWM6mE1D": {
@@ -191,6 +191,15 @@
       "metrics": {
         "stars": 17,
         "forks": 3
+      }
+    },
+    "github:aaen-studios/loom": {
+      "platform": "github",
+      "url": "https://github.com/aaen-studios/loom",
+      "published_at": "2026-09-15T15:50:54Z",
+      "metrics": {
+        "stars": 3,
+        "forks": 1
       }
     },
     "github:aaronorelup/grind-grimoire": {
@@ -721,7 +730,7 @@
       "published_at": "2026-10-08T09:45:25Z",
       "metrics": {
         "stars": 3,
-        "forks": 0
+        "forks": 1
       }
     },
     "github:arecibo-sys/voidwell-2": {
@@ -747,7 +756,7 @@
       "url": "https://github.com/arjunreddy91100/bumblebee-echo-garden",
       "published_at": "2026-11-12T04:25:02Z",
       "metrics": {
-        "stars": 0,
+        "stars": 1,
         "forks": 0
       }
     },
@@ -1053,7 +1062,7 @@
       "url": "https://github.com/billpwchan/halcyon",
       "published_at": "2026-10-04T03:57:14Z",
       "metrics": {
-        "stars": 7,
+        "stars": 8,
         "forks": 0
       }
     },
@@ -1953,8 +1962,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 17944,
-        "forks": 1397
+        "stars": 17952,
+        "forks": 1398
       }
     },
     "github:emollick/ai-portals": {
@@ -1963,7 +1972,7 @@
       "published_at": "2026-11-09T18:59:43Z",
       "metrics": {
         "stars": 212,
-        "forks": 54
+        "forks": 55
       }
     },
     "github:emollick/fable-refinery": {
@@ -2034,7 +2043,7 @@
       "url": "https://github.com/ethanplusai/zombies",
       "published_at": "2026-11-11T20:06:45Z",
       "metrics": {
-        "stars": 17,
+        "stars": 18,
         "forks": 5
       }
     },
@@ -2115,7 +2124,7 @@
       "url": "https://github.com/fancellu/motion3js",
       "published_at": "2026-11-06T16:28:42Z",
       "metrics": {
-        "stars": 10,
+        "stars": 11,
         "forks": 0
       }
     },
@@ -2565,7 +2574,7 @@
       "url": "https://github.com/glitchless-gg/glitchless",
       "published_at": "2026-10-21T05:41:06Z",
       "metrics": {
-        "stars": 15,
+        "stars": 16,
         "forks": 2
       }
     },
@@ -2691,7 +2700,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3105,
+        "stars": 3115,
         "forks": 352
       }
     },
@@ -2826,7 +2835,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 146,
+        "stars": 148,
         "forks": 19
       }
     },
@@ -2854,6 +2863,15 @@
       "published_at": "2026-09-08T22:36:00Z",
       "metrics": {
         "stars": 4,
+        "forks": 0
+      }
+    },
+    "github:iliv007/prime-agent": {
+      "platform": "github",
+      "url": "https://github.com/iliv007/prime-agent",
+      "published_at": "2026-11-04T07:55:07Z",
+      "metrics": {
+        "stars": 2,
         "forks": 0
       }
     },
@@ -3033,8 +3051,8 @@
       "url": "https://github.com/jbang2004/long-wind",
       "published_at": "2026-09-26T00:41:09Z",
       "metrics": {
-        "stars": 133,
-        "forks": 50
+        "stars": 134,
+        "forks": 51
       }
     },
     "github:jediconcepts/j1-racing": {
@@ -3141,7 +3159,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 148,
+        "stars": 151,
         "forks": 35
       }
     },
@@ -3358,7 +3376,7 @@
       "published_at": "2026-10-28T12:30:47Z",
       "metrics": {
         "stars": 316,
-        "forks": 141
+        "forks": 140
       }
     },
     "github:khanmjk/fable51_hourglass": {
@@ -3663,7 +3681,7 @@
       "url": "https://github.com/loktar00/lanternfall",
       "published_at": "2026-11-10T04:49:08Z",
       "metrics": {
-        "stars": 16,
+        "stars": 17,
         "forks": 9
       }
     },
@@ -3843,8 +3861,8 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 121,
-        "forks": 55
+        "stars": 123,
+        "forks": 56
       }
     },
     "github:maxbol/house-visualizer": {
@@ -4329,7 +4347,7 @@
       "url": "https://github.com/niaonao/pelecanus",
       "published_at": "2026-09-11T06:35:52Z",
       "metrics": {
-        "stars": 43,
+        "stars": 44,
         "forks": 5
       }
     },
@@ -4376,24 +4394,6 @@
       "metrics": {
         "stars": 3,
         "forks": 1
-      }
-    },
-    "github:nipale-ai/fable-5-1-one-prompt-game": {
-      "platform": "github",
-      "url": "https://github.com/nipale-ai/fable-5-1-one-prompt-game",
-      "published_at": "2026-09-01T19:29:12Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 1
-      }
-    },
-    "github:nipale-ai/galaxy": {
-      "platform": "github",
-      "url": "https://github.com/nipale-ai/galaxy",
-      "published_at": "2026-09-04T10:44:11Z",
-      "metrics": {
-        "stars": 1,
-        "forks": 0
       }
     },
     "github:nipale-ai/opus-5-5-overnight-builds": {
@@ -4527,7 +4527,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 550,
+        "stars": 551,
         "forks": 88
       }
     },
@@ -4878,7 +4878,7 @@
       "url": "https://github.com/realcodebear/saltline-fable-5.2",
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
-        "stars": 607,
+        "stars": 608,
         "forks": 174
       }
     },
@@ -5131,7 +5131,7 @@
       "published_at": "2026-10-22T12:43:31Z",
       "metrics": {
         "stars": 96,
-        "forks": 15
+        "forks": 16
       }
     },
     "github:sambit1110/portfolio": {
@@ -6840,7 +6840,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 82,
+        "stars": 83,
         "forks": 4
       }
     },
@@ -6921,8 +6921,8 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10736,
-        "forks": 656
+        "stars": 10737,
+        "forks": 657
       }
     },
     "github:zhushen12580/prs-please": {
@@ -7282,7 +7282,7 @@
       "url": "https://x.com/i/status/2119868968307695818",
       "published_at": "2026-11-09T19:05:21.000Z",
       "metrics": {
-        "likes": 4289,
+        "likes": 4286,
         "comments": 179
       }
     },
@@ -7318,7 +7318,7 @@
       "url": "https://x.com/i/status/2119877065701036047",
       "published_at": "2026-11-09T19:37:32.000Z",
       "metrics": {
-        "likes": 2416,
+        "likes": 2414,
         "comments": 94
       }
     },
@@ -7345,7 +7345,7 @@
       "url": "https://x.com/i/status/2119897113534529605",
       "published_at": "2026-11-09T20:57:12.000Z",
       "metrics": {
-        "likes": 592,
+        "likes": 591,
         "comments": 24
       }
     },
@@ -7354,7 +7354,7 @@
       "url": "https://x.com/i/status/2119900487688622171",
       "published_at": "2026-11-09T21:10:36.000Z",
       "metrics": {
-        "likes": 333,
+        "likes": 334,
         "comments": 37
       }
     },
@@ -7381,7 +7381,7 @@
       "url": "https://x.com/i/status/2119902109709537708",
       "published_at": "2026-11-09T21:17:03.000Z",
       "metrics": {
-        "likes": 7077,
+        "likes": 7080,
         "comments": 271
       }
     },
@@ -7489,7 +7489,7 @@
       "url": "https://x.com/i/status/2119918307457577163",
       "published_at": "2026-11-09T22:21:25.000Z",
       "metrics": {
-        "likes": 1974,
+        "likes": 1972,
         "comments": 227
       }
     },
@@ -7499,7 +7499,7 @@
       "published_at": "2026-11-09T22:50:32.000Z",
       "metrics": {
         "likes": 15103,
-        "comments": 859
+        "comments": 860
       }
     },
     "x:2119927838321328577": {
@@ -7516,7 +7516,7 @@
       "url": "https://x.com/i/status/2119935331499925557",
       "published_at": "2026-11-09T23:29:04.000Z",
       "metrics": {
-        "likes": 1993,
+        "likes": 1994,
         "comments": 136
       }
     },
@@ -7543,7 +7543,7 @@
       "url": "https://x.com/i/status/2120007830065614926",
       "published_at": "2026-11-10T04:17:09.000Z",
       "metrics": {
-        "likes": 247,
+        "likes": 246,
         "comments": 47
       }
     },
@@ -7606,7 +7606,7 @@
       "url": "https://x.com/i/status/2120154573356793883",
       "published_at": "2026-11-10T14:00:15.000Z",
       "metrics": {
-        "likes": 1096,
+        "likes": 1097,
         "comments": 80
       }
     },
@@ -7615,7 +7615,7 @@
       "url": "https://x.com/i/status/2120167560700383572",
       "published_at": "2026-11-10T14:51:51.000Z",
       "metrics": {
-        "likes": 975,
+        "likes": 976,
         "comments": 43
       }
     },
@@ -7633,7 +7633,7 @@
       "url": "https://x.com/i/status/2120192761542615271",
       "published_at": "2026-11-10T16:32:00.000Z",
       "metrics": {
-        "likes": 1451,
+        "likes": 1450,
         "comments": 119
       }
     },
@@ -7669,7 +7669,7 @@
       "url": "https://x.com/i/status/2120282133503820150",
       "published_at": "2026-11-10T22:27:08.000Z",
       "metrics": {
-        "likes": 7493,
+        "likes": 7496,
         "comments": 674
       }
     },
@@ -7678,7 +7678,7 @@
       "url": "https://x.com/i/status/2120284261089673376",
       "published_at": "2026-11-10T22:35:35.000Z",
       "metrics": {
-        "likes": 17956,
+        "likes": 17953,
         "comments": 507
       }
     },
@@ -7687,8 +7687,8 @@
       "url": "https://x.com/i/status/2120341251178594532",
       "published_at": "2026-11-11T02:22:02.000Z",
       "metrics": {
-        "likes": 8014,
-        "comments": 395
+        "likes": 8017,
+        "comments": 394
       }
     },
     "x:2120374208043876422": {
@@ -7759,6 +7759,14 @@
     },
     {
       "source": "github:michaelcrosato/robot-warrior",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:nipale-ai/fable-5-1-one-prompt-game",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:nipale-ai/galaxy",
       "reason": "Not public or not found"
     },
     {
