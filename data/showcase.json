@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:51:36Z",
+  "updated_at": "2026-12-06T08:40:12Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -652,7 +652,7 @@
       "url": "https://github.com/anstapnever/one-sweep",
       "published_at": "2026-11-09T12:31:11Z",
       "metrics": {
-        "stars": 24,
+        "stars": 25,
         "forks": 5
       }
     },
@@ -778,7 +778,7 @@
       "url": "https://github.com/arnie016/flight-simulator-fable5",
       "published_at": "2026-07-06T16:55:46Z",
       "metrics": {
-        "stars": 7,
+        "stars": 8,
         "forks": 2
       }
     },
@@ -860,7 +860,7 @@
       "published_at": "2026-09-18T22:04:49Z",
       "metrics": {
         "stars": 20,
-        "forks": 8
+        "forks": 9
       }
     },
     "github:atoomnetmarc/3d-sorting-algorithm-visualizer": {
@@ -1193,7 +1193,7 @@
       "published_at": "2026-09-01T20:40:46Z",
       "metrics": {
         "stars": 17,
-        "forks": 13
+        "forks": 14
       }
     },
     "github:bruce12-glitch/nullvoid.ai": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 17959,
-        "forks": 1401
+        "stars": 17966,
+        "forks": 1403
       }
     },
     "github:emollick/ai-portals": {
@@ -2039,15 +2039,6 @@
       "published_at": "2026-11-09T23:52:02Z",
       "metrics": {
         "stars": 2,
-        "forks": 0
-      }
-    },
-    "github:evangel2022/urban-fpv-drone-simulator": {
-      "platform": "github",
-      "url": "https://github.com/evangel2022/urban-fpv-drone-simulator",
-      "published_at": "2026-06-08T04:28:14Z",
-      "metrics": {
-        "stars": 1,
         "forks": 0
       }
     },
@@ -2686,7 +2677,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3119,
+        "stars": 3120,
         "forks": 354
       }
     },
@@ -2821,7 +2812,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 151,
+        "stars": 152,
         "forks": 20
       }
     },
@@ -3145,7 +3136,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 157,
+        "stars": 158,
         "forks": 37
       }
     },
@@ -3847,7 +3838,7 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 125,
+        "stars": 128,
         "forks": 60
       }
     },
@@ -3965,7 +3956,7 @@
       "published_at": "2026-11-09T22:28:22Z",
       "metrics": {
         "stars": 146,
-        "forks": 32
+        "forks": 33
       }
     },
     "github:mihaibulic2/test-game-claude-4.8": {
@@ -4513,7 +4504,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 556,
+        "stars": 557,
         "forks": 88
       }
     },
@@ -4864,7 +4855,7 @@
       "url": "https://github.com/realcodebear/saltline-fable-5.2",
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
-        "stars": 610,
+        "stars": 612,
         "forks": 174
       }
     },
@@ -4999,7 +4990,7 @@
       "url": "https://github.com/robin-senpai/fpv-drone",
       "published_at": "2026-11-13T17:44:03Z",
       "metrics": {
-        "stars": 1,
+        "stars": 2,
         "forks": 0
       }
     },
@@ -5630,7 +5621,7 @@
       "published_at": "2026-11-10T13:48:18Z",
       "metrics": {
         "stars": 6,
-        "forks": 6
+        "forks": 7
       }
     },
     "github:stpulleyking/horizonripples": {
@@ -6565,7 +6556,7 @@
       "url": "https://github.com/wquguru/fable52-fps-repro",
       "published_at": "2026-11-11T04:58:58Z",
       "metrics": {
-        "stars": 131,
+        "stars": 132,
         "forks": 24
       }
     },
@@ -6907,8 +6898,8 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10746,
-        "forks": 656
+        "stars": 10747,
+        "forks": 657
       }
     },
     "github:zhushen12580/prs-please": {
@@ -7268,7 +7259,7 @@
       "url": "https://x.com/i/status/2119868968307695818",
       "published_at": "2026-11-09T19:05:21.000Z",
       "metrics": {
-        "likes": 4288,
+        "likes": 4290,
         "comments": 180
       }
     },
@@ -7295,7 +7286,7 @@
       "url": "https://x.com/i/status/2119876449494540554",
       "published_at": "2026-11-09T19:35:05.000Z",
       "metrics": {
-        "likes": 520,
+        "likes": 519,
         "comments": 55
       }
     },
@@ -7367,7 +7358,7 @@
       "url": "https://x.com/i/status/2119902109709537708",
       "published_at": "2026-11-09T21:17:03.000Z",
       "metrics": {
-        "likes": 7079,
+        "likes": 7080,
         "comments": 271
       }
     },
@@ -7457,7 +7448,7 @@
       "url": "https://x.com/i/status/2119910195325481026",
       "published_at": "2026-11-09T21:49:11.000Z",
       "metrics": {
-        "likes": 1038,
+        "likes": 1037,
         "comments": 140
       }
     },
@@ -7466,7 +7457,7 @@
       "url": "https://x.com/i/status/2119915123070644263",
       "published_at": "2026-11-09T22:08:46.000Z",
       "metrics": {
-        "likes": 117,
+        "likes": 116,
         "comments": 5
       }
     },
@@ -7475,7 +7466,7 @@
       "url": "https://x.com/i/status/2119918307457577163",
       "published_at": "2026-11-09T22:21:25.000Z",
       "metrics": {
-        "likes": 1973,
+        "likes": 1975,
         "comments": 227
       }
     },
@@ -7484,7 +7475,7 @@
       "url": "https://x.com/i/status/2119925633564463609",
       "published_at": "2026-11-09T22:50:32.000Z",
       "metrics": {
-        "likes": 15102,
+        "likes": 15103,
         "comments": 860
       }
     },
@@ -7592,7 +7583,7 @@
       "url": "https://x.com/i/status/2120154573356793883",
       "published_at": "2026-11-10T14:00:15.000Z",
       "metrics": {
-        "likes": 1097,
+        "likes": 1096,
         "comments": 80
       }
     },
@@ -7619,7 +7610,7 @@
       "url": "https://x.com/i/status/2120192761542615271",
       "published_at": "2026-11-10T16:32:00.000Z",
       "metrics": {
-        "likes": 1449,
+        "likes": 1450,
         "comments": 119
       }
     },
@@ -7637,7 +7628,7 @@
       "url": "https://x.com/i/status/2120238844754923874",
       "published_at": "2026-11-10T19:35:07.000Z",
       "metrics": {
-        "likes": 1822,
+        "likes": 1825,
         "comments": 166
       }
     },
@@ -7646,7 +7637,7 @@
       "url": "https://x.com/i/status/2120248525254742318",
       "published_at": "2026-11-10T20:13:35.000Z",
       "metrics": {
-        "likes": 302,
+        "likes": 301,
         "comments": 104
       }
     },
@@ -7655,7 +7646,7 @@
       "url": "https://x.com/i/status/2120282133503820150",
       "published_at": "2026-11-10T22:27:08.000Z",
       "metrics": {
-        "likes": 7496,
+        "likes": 7493,
         "comments": 674
       }
     },
@@ -7664,7 +7655,7 @@
       "url": "https://x.com/i/status/2120284261089673376",
       "published_at": "2026-11-10T22:35:35.000Z",
       "metrics": {
-        "likes": 17954,
+        "likes": 17947,
         "comments": 507
       }
     },
@@ -7673,7 +7664,7 @@
       "url": "https://x.com/i/status/2120341251178594532",
       "published_at": "2026-11-11T02:22:02.000Z",
       "metrics": {
-        "likes": 8019,
+        "likes": 8017,
         "comments": 393
       }
     },
@@ -7733,6 +7724,10 @@
     },
     {
       "source": "github:erinrusevtheone/aion-core",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:evangel2022/urban-fpv-drone-simulator",
       "reason": "Not public or not found"
     },
     {
