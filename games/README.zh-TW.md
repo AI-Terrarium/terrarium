@@ -15,9 +15,9 @@
 
 <h1 align="center">遊戲</h1>
 
-<p align="center">628 個項目。 從射擊、競速與飛行，到冒險、解謎和沙盒。</p>
+<p align="center">629 個項目。 從射擊、競速與飛行，到冒險、解謎和沙盒。</p>
 
-<p><a href="#genre-shooter">射擊</a> <b>111</b> · <a href="#genre-action-and-combat">動作與戰鬥</a> <b>57</b> · <a href="#genre-platformer-and-runner">平台跳躍與跑酷</a> <b>38</b> · <a href="#genre-racing-and-driving">競速與駕駛</a> <b>75</b> · <a href="#genre-flight">飛行</a> <b>28</b> · <a href="#genre-sports">運動</a> <b>15</b> · <a href="#genre-adventure-and-exploration">冒險與探索</a> <b>77</b> · <a href="#genre-puzzle">解謎</a> <b>23</b> · <a href="#genre-strategy-and-management">策略與經營</a> <b>47</b> · <a href="#genre-sandbox">沙盒</a> <b>27</b> · <a href="#genre-casual-and-arcade">休閒與街機</a> <b>35</b> · <a href="#genre-interactive-story">互動敘事</a> <b>3</b> · <a href="#genre-simulation-and-visualization">模擬與視覺化</a> <b>4</b> · <a href="#genre-other-games">其他遊戲</a> <b>88</b></p>
+<p><a href="#genre-shooter">射擊</a> <b>111</b> · <a href="#genre-action-and-combat">動作與戰鬥</a> <b>57</b> · <a href="#genre-platformer-and-runner">平台跳躍與跑酷</a> <b>38</b> · <a href="#genre-racing-and-driving">競速與駕駛</a> <b>75</b> · <a href="#genre-flight">飛行</a> <b>28</b> · <a href="#genre-sports">運動</a> <b>15</b> · <a href="#genre-adventure-and-exploration">冒險與探索</a> <b>77</b> · <a href="#genre-puzzle">解謎</a> <b>23</b> · <a href="#genre-strategy-and-management">策略與經營</a> <b>47</b> · <a href="#genre-sandbox">沙盒</a> <b>27</b> · <a href="#genre-casual-and-arcade">休閒與街機</a> <b>35</b> · <a href="#genre-interactive-story">互動敘事</a> <b>3</b> · <a href="#genre-simulation-and-visualization">模擬與視覺化</a> <b>4</b> · <a href="#genre-other-games">其他遊戲</a> <b>89</b></p>
 
 <!-- CATALOG:START -->
 
@@ -1315,6 +1315,8 @@
 
 <tr><td><a href="https://vippi.vercel.app/">Vippi</a></td><td>@Shrit1401</td><td>授權條款不明</td><td>—</td></tr>
 
+<tr><td><a href="https://vumdayen.com">vumdayen-bot-team</a></td><td><a href="https://github.com/Vumdayen">Vumdayen</a></td><td>MIT</td><td><a href="https://github.com/vumdayen/vumdayen-bot-team">原始碼</a></td></tr>
+
 <tr><td><a href="https://chenzihong-gavin.github.io/weekly-vibe-coding/">weekly-vibe-coding</a></td><td><a href="https://github.com/ChenZiHong-Gavin">ChenZiHong-Gavin</a></td><td>Apache-2.0</td><td><a href="https://github.com/chenzihong-gavin/weekly-vibe-coding">原始碼</a></td></tr>
 
 <tr><td><a href="https://github.com/cucarol/moyu">moyu</a><br>合集，3 個作品</td><td><a href="https://github.com/cucarol">cuca</a></td><td>MIT</td><td><a href="https://github.com/cucarol/moyu">原始碼</a> · <a href="https://huggingface.co/datasets/AI-Terrarium/terrarium-open-works/tree/main/games/moyu">檔案</a></td></tr>
@@ -1325,4 +1327,4 @@
 
 ---
 
-<p align="center"><a href="../docs/i18n/README.zh-TW.md"><img src="../assets/logo.svg" height="32" alt="Terrarium"></a><br><sub><a href="../docs/i18n/README.zh-TW.md">首頁</a> · <a href="README.zh-TW.md">遊戲</a> · <a href="../scenes/README.zh-TW.md">世界與場景</a> · <a href="../videos/README.zh-TW.md">影片</a> · <a href="../tools/README.zh-TW.md">工具</a> · <a href="../visualizations/README.zh-TW.md">視覺化</a> · <a href="../wallpapers/README.zh-TW.md">桌布</a> · <a href="#top">返回頂端</a><br>目錄資料：2026-12-05</sub></p>
+<p align="center"><a href="../docs/i18n/README.zh-TW.md"><img src="../assets/logo.svg" height="32" alt="Terrarium"></a><br><sub><a href="../docs/i18n/README.zh-TW.md">首頁</a> · <a href="README.zh-TW.md">遊戲</a> · <a href="../scenes/README.zh-TW.md">世界與場景</a> · <a href="../videos/README.zh-TW.md">影片</a> · <a href="../tools/README.zh-TW.md">工具</a> · <a href="../visualizations/README.zh-TW.md">視覺化</a> · <a href="../wallpapers/README.zh-TW.md">桌布</a> · <a href="#top">返回頂端</a><br>目錄資料：2026-12-07</sub></p>
