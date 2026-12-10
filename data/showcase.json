@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T12:36:05Z",
+  "updated_at": "2026-12-10T06:47:18Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -301,7 +301,7 @@
       "url": "https://github.com/aditazzz/suno-youtube-aditazzz-music",
       "published_at": "2026-10-26T23:30:26Z",
       "metrics": {
-        "stars": 14,
+        "stars": 15,
         "forks": 1
       }
     },
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1084,
+        "stars": 1085,
         "forks": 163
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 17996,
-        "forks": 1416
+        "stars": 18002,
+        "forks": 1419
       }
     },
     "github:emollick/ai-portals": {
@@ -2029,8 +2029,8 @@
       "url": "https://github.com/ethanplusai/zombies",
       "published_at": "2026-11-11T20:06:45Z",
       "metrics": {
-        "stars": 19,
-        "forks": 5
+        "stars": 20,
+        "forks": 7
       }
     },
     "github:eval-forge/claude-battle": {
@@ -2146,7 +2146,7 @@
       "url": "https://github.com/felixgollnhuber/t3-office",
       "published_at": "2026-10-13T02:35:40Z",
       "metrics": {
-        "stars": 4,
+        "stars": 5,
         "forks": 2
       }
     },
@@ -2551,7 +2551,7 @@
       "url": "https://github.com/glitchless-gg/glitchless",
       "published_at": "2026-10-21T05:41:06Z",
       "metrics": {
-        "stars": 19,
+        "stars": 20,
         "forks": 2
       }
     },
@@ -2677,8 +2677,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3161,
-        "forks": 360
+        "stars": 3190,
+        "forks": 364
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -3136,8 +3136,8 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 162,
-        "forks": 39
+        "stars": 174,
+        "forks": 43
       }
     },
     "github:jkobierczynski/hologram-interference-bench": {
@@ -3163,7 +3163,7 @@
       "url": "https://github.com/joeseesun/ai-fushengji",
       "published_at": "2026-10-28T03:53:34Z",
       "metrics": {
-        "stars": 3,
+        "stars": 4,
         "forks": 1
       }
     },
@@ -3649,7 +3649,7 @@
       "url": "https://github.com/loktar00/codevember",
       "published_at": "2026-11-08T01:59:16Z",
       "metrics": {
-        "stars": 1,
+        "stars": 2,
         "forks": 0
       }
     },
@@ -3765,15 +3765,6 @@
       "platform": "github",
       "url": "https://github.com/manaiakalani/catchbugswithmax",
       "published_at": "2025-08-21T14:20:49Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:manuelportugalreis/agent-office": {
-      "platform": "github",
-      "url": "https://github.com/manuelportugalreis/agent-office",
-      "published_at": "2026-11-05T05:32:22Z",
       "metrics": {
         "stars": 0,
         "forks": 0
@@ -4324,8 +4315,8 @@
       "url": "https://github.com/niaonao/pelecanus",
       "published_at": "2026-09-11T06:35:52Z",
       "metrics": {
-        "stars": 50,
-        "forks": 5
+        "stars": 51,
+        "forks": 6
       }
     },
     "github:nightlybuildhq/slash-motion": {
@@ -4504,7 +4495,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 570,
+        "stars": 572,
         "forks": 88
       }
     },
@@ -4855,7 +4846,7 @@
       "url": "https://github.com/realcodebear/saltline-fable-5.2",
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
-        "stars": 620,
+        "stars": 623,
         "forks": 176
       }
     },
@@ -4892,7 +4883,7 @@
       "published_at": "2026-11-28T07:47:23Z",
       "metrics": {
         "stars": 4,
-        "forks": 2
+        "forks": 3
       }
     },
     "github:retrocodes12/ultracraft": {
@@ -6655,7 +6646,7 @@
       "url": "https://github.com/xxcool/smart-warehouse",
       "published_at": "2026-09-22T09:59:37Z",
       "metrics": {
-        "stars": 54,
+        "stars": 55,
         "forks": 24
       }
     },
@@ -6826,8 +6817,8 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 85,
-        "forks": 4
+        "stars": 136,
+        "forks": 6
       }
     },
     "github:yuyang2230/saltline-resort-island": {
@@ -6907,8 +6898,8 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10777,
-        "forks": 658
+        "stars": 10780,
+        "forks": 657
       }
     },
     "github:zhushen12580/prs-please": {
@@ -7241,7 +7232,7 @@
       "url": "https://x.com/i/status/2119728047754547326",
       "published_at": "2026-11-09T09:45:23.000Z",
       "metrics": {
-        "likes": 429,
+        "likes": 430,
         "comments": 40
       }
     },
@@ -7259,7 +7250,7 @@
       "url": "https://x.com/i/status/2119868629491789992",
       "published_at": "2026-11-09T19:04:01.000Z",
       "metrics": {
-        "likes": 132,
+        "likes": 130,
         "comments": 4
       }
     },
@@ -7269,7 +7260,7 @@
       "published_at": "2026-11-09T19:05:21.000Z",
       "metrics": {
         "likes": 4292,
-        "comments": 180
+        "comments": 179
       }
     },
     "x:2119870965106483384": {
@@ -7286,7 +7277,7 @@
       "url": "https://x.com/i/status/2119872098306810226",
       "published_at": "2026-11-09T19:17:48.000Z",
       "metrics": {
-        "likes": 311,
+        "likes": 312,
         "comments": 15
       }
     },
@@ -7295,7 +7286,7 @@
       "url": "https://x.com/i/status/2119876449494540554",
       "published_at": "2026-11-09T19:35:05.000Z",
       "metrics": {
-        "likes": 519,
+        "likes": 520,
         "comments": 55
       }
     },
@@ -7304,7 +7295,7 @@
       "url": "https://x.com/i/status/2119877065701036047",
       "published_at": "2026-11-09T19:37:32.000Z",
       "metrics": {
-        "likes": 2415,
+        "likes": 2416,
         "comments": 94
       }
     },
@@ -7331,7 +7322,7 @@
       "url": "https://x.com/i/status/2119897113534529605",
       "published_at": "2026-11-09T20:57:12.000Z",
       "metrics": {
-        "likes": 591,
+        "likes": 592,
         "comments": 24
       }
     },
@@ -7367,7 +7358,7 @@
       "url": "https://x.com/i/status/2119902109709537708",
       "published_at": "2026-11-09T21:17:03.000Z",
       "metrics": {
-        "likes": 7078,
+        "likes": 7082,
         "comments": 271
       }
     },
@@ -7466,7 +7457,7 @@
       "url": "https://x.com/i/status/2119915123070644263",
       "published_at": "2026-11-09T22:08:46.000Z",
       "metrics": {
-        "likes": 115,
+        "likes": 116,
         "comments": 5
       }
     },
@@ -7484,7 +7475,7 @@
       "url": "https://x.com/i/status/2119925633564463609",
       "published_at": "2026-11-09T22:50:32.000Z",
       "metrics": {
-        "likes": 15100,
+        "likes": 15102,
         "comments": 860
       }
     },
@@ -7502,7 +7493,7 @@
       "url": "https://x.com/i/status/2119935331499925557",
       "published_at": "2026-11-09T23:29:04.000Z",
       "metrics": {
-        "likes": 1991,
+        "likes": 1994,
         "comments": 136
       }
     },
@@ -7529,7 +7520,7 @@
       "url": "https://x.com/i/status/2120007830065614926",
       "published_at": "2026-11-10T04:17:09.000Z",
       "metrics": {
-        "likes": 246,
+        "likes": 245,
         "comments": 47
       }
     },
@@ -7601,7 +7592,7 @@
       "url": "https://x.com/i/status/2120167560700383572",
       "published_at": "2026-11-10T14:51:51.000Z",
       "metrics": {
-        "likes": 974,
+        "likes": 975,
         "comments": 43
       }
     },
@@ -7637,8 +7628,8 @@
       "url": "https://x.com/i/status/2120238844754923874",
       "published_at": "2026-11-10T19:35:07.000Z",
       "metrics": {
-        "likes": 1831,
-        "comments": 166
+        "likes": 1832,
+        "comments": 167
       }
     },
     "x:2120248525254742318": {
@@ -7655,7 +7646,7 @@
       "url": "https://x.com/i/status/2120282133503820150",
       "published_at": "2026-11-10T22:27:08.000Z",
       "metrics": {
-        "likes": 7482,
+        "likes": 7485,
         "comments": 674
       }
     },
@@ -7664,7 +7655,7 @@
       "url": "https://x.com/i/status/2120284261089673376",
       "published_at": "2026-11-10T22:35:35.000Z",
       "metrics": {
-        "likes": 17936,
+        "likes": 17933,
         "comments": 508
       }
     },
@@ -7673,7 +7664,7 @@
       "url": "https://x.com/i/status/2120341251178594532",
       "published_at": "2026-11-11T02:22:02.000Z",
       "metrics": {
-        "likes": 8011,
+        "likes": 8008,
         "comments": 393
       }
     },
@@ -7701,7 +7692,7 @@
       "published_at": "2026-11-11T05:08:07.000Z",
       "metrics": {
         "likes": 20,
-        "comments": 34
+        "comments": 33
       }
     },
     "x:2120383332722905400": {
@@ -7749,6 +7740,10 @@
     },
     {
       "source": "github:hirosichen/ai-sky-rings-game",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:manuelportugalreis/agent-office",
       "reason": "Not public or not found"
     },
     {
