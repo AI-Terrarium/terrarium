@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T01:06:56Z",
+  "updated_at": "2026-12-14T00:47:17Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -184,7 +184,7 @@
       "url": "https://github.com/aaen-studios/loom",
       "published_at": "2026-09-15T15:50:54Z",
       "metrics": {
-        "stars": 8,
+        "stars": 10,
         "forks": 2
       }
     },
@@ -491,7 +491,7 @@
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
         "stars": 1088,
-        "forks": 164
+        "forks": 165
       }
     },
     "github:allocsys/madmcp-orchestration-viz": {
@@ -734,7 +734,7 @@
       "published_at": "2026-07-29T01:53:17Z",
       "metrics": {
         "stars": 3,
-        "forks": 2
+        "forks": 3
       }
     },
     "github:arjunreddy91100/bumblebee-echo-garden": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18021,
-        "forks": 1432
+        "stars": 18029,
+        "forks": 1437
       }
     },
     "github:emollick/ai-portals": {
@@ -2029,7 +2029,7 @@
       "url": "https://github.com/ethanplusai/zombies",
       "published_at": "2026-11-11T20:06:45Z",
       "metrics": {
-        "stars": 20,
+        "stars": 21,
         "forks": 7
       }
     },
@@ -2551,7 +2551,7 @@
       "url": "https://github.com/glitchless-gg/glitchless",
       "published_at": "2026-10-21T05:41:06Z",
       "metrics": {
-        "stars": 54,
+        "stars": 57,
         "forks": 4
       }
     },
@@ -2677,7 +2677,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3229,
+        "stars": 3236,
         "forks": 372
       }
     },
@@ -2812,7 +2812,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 169,
+        "stars": 171,
         "forks": 21
       }
     },
@@ -3136,7 +3136,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 190,
+        "stars": 191,
         "forks": 44
       }
     },
@@ -3470,7 +3470,7 @@
       "published_at": "2026-09-19T16:25:28Z",
       "metrics": {
         "stars": 7,
-        "forks": 0
+        "forks": 1
       }
     },
     "github:kutluhangil/rebuildrebreak": {
@@ -3524,16 +3524,7 @@
       "published_at": "2026-11-11T12:17:46Z",
       "metrics": {
         "stars": 13,
-        "forks": 8
-      }
-    },
-    "github:learnprompt/fowl-fortress": {
-      "platform": "github",
-      "url": "https://github.com/learnprompt/fowl-fortress",
-      "published_at": "2026-09-02T02:37:51Z",
-      "metrics": {
-        "stars": 1,
-        "forks": 0
+        "forks": 9
       }
     },
     "github:leereilly/rubiks-rubrics": {
@@ -3569,7 +3560,7 @@
       "published_at": "2026-10-15T08:48:25Z",
       "metrics": {
         "stars": 161,
-        "forks": 25
+        "forks": 26
       }
     },
     "github:leonxlnx/unsung-vale": {
@@ -4315,7 +4306,7 @@
       "url": "https://github.com/niaonao/pelecanus",
       "published_at": "2026-09-11T06:35:52Z",
       "metrics": {
-        "stars": 62,
+        "stars": 65,
         "forks": 7
       }
     },
@@ -4495,7 +4486,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 582,
+        "stars": 583,
         "forks": 92
       }
     },
@@ -4846,7 +4837,7 @@
       "url": "https://github.com/realcodebear/saltline-fable-5.2",
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
-        "stars": 630,
+        "stars": 634,
         "forks": 178
       }
     },
@@ -4883,7 +4874,7 @@
       "published_at": "2026-11-28T07:47:23Z",
       "metrics": {
         "stars": 4,
-        "forks": 4
+        "forks": 5
       }
     },
     "github:retrocodes12/ultracraft": {
@@ -5098,7 +5089,7 @@
       "url": "https://github.com/sam1983aing/ticket-tear",
       "published_at": "2026-10-22T12:43:31Z",
       "metrics": {
-        "stars": 96,
+        "stars": 97,
         "forks": 16
       }
     },
@@ -5378,7 +5369,7 @@
       "published_at": "2026-07-17T16:16:14Z",
       "metrics": {
         "stars": 0,
-        "forks": 1
+        "forks": 0
       }
     },
     "github:siddqamar/midnight-shuto": {
@@ -6385,7 +6376,7 @@
       "url": "https://github.com/vladi21k/3dscenerenderer",
       "published_at": "2026-10-18T18:15:48Z",
       "metrics": {
-        "stars": 15,
+        "stars": 16,
         "forks": 0
       }
     },
@@ -6556,7 +6547,7 @@
       "url": "https://github.com/wquguru/fable52-fps-repro",
       "published_at": "2026-11-11T04:58:58Z",
       "metrics": {
-        "stars": 138,
+        "stars": 139,
         "forks": 25
       }
     },
@@ -6817,7 +6808,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 843,
+        "stars": 864,
         "forks": 34
       }
     },
@@ -6898,8 +6889,8 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10792,
-        "forks": 654
+        "stars": 10800,
+        "forks": 655
       }
     },
     "github:zhushen12580/prs-please": {
@@ -7232,7 +7223,7 @@
       "url": "https://x.com/i/status/2119728047754547326",
       "published_at": "2026-11-09T09:45:23.000Z",
       "metrics": {
-        "likes": 430,
+        "likes": 429,
         "comments": 40
       }
     },
@@ -7259,7 +7250,7 @@
       "url": "https://x.com/i/status/2119868968307695818",
       "published_at": "2026-11-09T19:05:21.000Z",
       "metrics": {
-        "likes": 4296,
+        "likes": 4293,
         "comments": 179
       }
     },
@@ -7358,7 +7349,7 @@
       "url": "https://x.com/i/status/2119902109709537708",
       "published_at": "2026-11-09T21:17:03.000Z",
       "metrics": {
-        "likes": 7082,
+        "likes": 7083,
         "comments": 271
       }
     },
@@ -7448,7 +7439,7 @@
       "url": "https://x.com/i/status/2119910195325481026",
       "published_at": "2026-11-09T21:49:11.000Z",
       "metrics": {
-        "likes": 1035,
+        "likes": 1034,
         "comments": 140
       }
     },
@@ -7475,7 +7466,7 @@
       "url": "https://x.com/i/status/2119925633564463609",
       "published_at": "2026-11-09T22:50:32.000Z",
       "metrics": {
-        "likes": 15096,
+        "likes": 15097,
         "comments": 858
       }
     },
@@ -7493,7 +7484,7 @@
       "url": "https://x.com/i/status/2119935331499925557",
       "published_at": "2026-11-09T23:29:04.000Z",
       "metrics": {
-        "likes": 1993,
+        "likes": 1994,
         "comments": 136
       }
     },
@@ -7538,7 +7529,7 @@
       "url": "https://x.com/i/status/2120010936584945922",
       "published_at": "2026-11-10T04:29:29.000Z",
       "metrics": {
-        "likes": 694,
+        "likes": 693,
         "comments": 66
       }
     },
@@ -7592,7 +7583,7 @@
       "url": "https://x.com/i/status/2120167560700383572",
       "published_at": "2026-11-10T14:51:51.000Z",
       "metrics": {
-        "likes": 974,
+        "likes": 975,
         "comments": 43
       }
     },
@@ -7610,7 +7601,7 @@
       "url": "https://x.com/i/status/2120192761542615271",
       "published_at": "2026-11-10T16:32:00.000Z",
       "metrics": {
-        "likes": 1450,
+        "likes": 1449,
         "comments": 119
       }
     },
@@ -7655,7 +7646,7 @@
       "url": "https://x.com/i/status/2120284261089673376",
       "published_at": "2026-11-10T22:35:35.000Z",
       "metrics": {
-        "likes": 17935,
+        "likes": 17929,
         "comments": 506
       }
     },
@@ -7740,6 +7731,10 @@
     },
     {
       "source": "github:hirosichen/ai-sky-rings-game",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:learnprompt/fowl-fortress",
       "reason": "Not public or not found"
     },
     {
