@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T08:01:19Z",
+  "updated_at": "2026-12-16T19:28:54Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1094,
+        "stars": 1095,
         "forks": 168
       }
     },
@@ -859,8 +859,8 @@
       "url": "https://github.com/atlassian-labs/roving-office",
       "published_at": "2026-09-18T22:04:49Z",
       "metrics": {
-        "stars": 20,
-        "forks": 10
+        "stars": 21,
+        "forks": 11
       }
     },
     "github:atoomnetmarc/3d-sorting-algorithm-visualizer": {
@@ -1471,7 +1471,7 @@
       "url": "https://github.com/corosolto/client",
       "published_at": "2026-07-17T16:15:28Z",
       "metrics": {
-        "stars": 266,
+        "stars": 265,
         "forks": 42
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18050,
-        "forks": 1454
+        "stars": 18054,
+        "forks": 1459
       }
     },
     "github:emollick/ai-portals": {
@@ -2137,7 +2137,7 @@
       "url": "https://github.com/felixgollnhuber/t3-office",
       "published_at": "2026-10-13T02:35:40Z",
       "metrics": {
-        "stars": 5,
+        "stars": 6,
         "forks": 2
       }
     },
@@ -2668,8 +2668,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3289,
-        "forks": 375
+        "stars": 3294,
+        "forks": 376
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -3127,7 +3127,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 198,
+        "stars": 199,
         "forks": 44
       }
     },
@@ -3343,7 +3343,7 @@
       "url": "https://github.com/khanh020905/my-office",
       "published_at": "2026-10-28T12:30:47Z",
       "metrics": {
-        "stars": 323,
+        "stars": 324,
         "forks": 144
       }
     },
@@ -3443,7 +3443,7 @@
       "published_at": "2026-10-05T07:21:09Z",
       "metrics": {
         "stars": 23,
-        "forks": 9
+        "forks": 10
       }
     },
     "github:krowawui/3d-rubik-s-cube-game": {
@@ -3586,7 +3586,7 @@
       "url": "https://github.com/lighting1130/level-layout-designer",
       "published_at": "2026-11-20T09:11:26Z",
       "metrics": {
-        "stars": 1,
+        "stars": 2,
         "forks": 0
       }
     },
@@ -3929,7 +3929,7 @@
       "published_at": "2026-11-09T22:28:22Z",
       "metrics": {
         "stars": 150,
-        "forks": 32
+        "forks": 33
       }
     },
     "github:mihaibulic2/test-game-claude-4.8": {
@@ -4478,7 +4478,7 @@
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
         "stars": 598,
-        "forks": 92
+        "forks": 93
       }
     },
     "github:oplosy/space": {
@@ -5503,8 +5503,8 @@
       "url": "https://github.com/sorryhumans/roost",
       "published_at": "2026-06-11T22:53:43Z",
       "metrics": {
-        "stars": 6,
-        "forks": 1
+        "stars": 7,
+        "forks": 2
       }
     },
     "github:soundraysshingo3/parallel-universe": {
@@ -6485,7 +6485,7 @@
       "published_at": "2026-11-10T04:36:23Z",
       "metrics": {
         "stars": 6,
-        "forks": 3
+        "forks": 4
       }
     },
     "github:wjb127/ss-040-fable-game-dev-practice-02": {
@@ -6790,7 +6790,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 899,
+        "stars": 903,
         "forks": 38
       }
     },
@@ -6871,7 +6871,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10826,
+        "stars": 10836,
         "forks": 656
       }
     },
@@ -7241,7 +7241,7 @@
       "url": "https://x.com/i/status/2119870965106483384",
       "published_at": "2026-11-09T19:13:18.000Z",
       "metrics": {
-        "likes": 747,
+        "likes": 746,
         "comments": 52
       }
     },
@@ -7259,7 +7259,7 @@
       "url": "https://x.com/i/status/2119876449494540554",
       "published_at": "2026-11-09T19:35:05.000Z",
       "metrics": {
-        "likes": 519,
+        "likes": 518,
         "comments": 55
       }
     },
@@ -7322,7 +7322,7 @@
       "url": "https://x.com/i/status/2119901658394358005",
       "published_at": "2026-11-09T21:15:15.000Z",
       "metrics": {
-        "likes": 145,
+        "likes": 144,
         "comments": 25
       }
     },
@@ -7331,7 +7331,7 @@
       "url": "https://x.com/i/status/2119902109709537708",
       "published_at": "2026-11-09T21:17:03.000Z",
       "metrics": {
-        "likes": 7079,
+        "likes": 7077,
         "comments": 271
       }
     },
@@ -7439,7 +7439,7 @@
       "url": "https://x.com/i/status/2119918307457577163",
       "published_at": "2026-11-09T22:21:25.000Z",
       "metrics": {
-        "likes": 1971,
+        "likes": 1970,
         "comments": 227
       }
     },
@@ -7448,7 +7448,7 @@
       "url": "https://x.com/i/status/2119925633564463609",
       "published_at": "2026-11-09T22:50:32.000Z",
       "metrics": {
-        "likes": 15094,
+        "likes": 15090,
         "comments": 855
       }
     },
@@ -7502,7 +7502,7 @@
       "url": "https://x.com/i/status/2120010028073771323",
       "published_at": "2026-11-10T04:25:53.000Z",
       "metrics": {
-        "likes": 198,
+        "likes": 197,
         "comments": 11
       }
     },
@@ -7556,7 +7556,7 @@
       "url": "https://x.com/i/status/2120154573356793883",
       "published_at": "2026-11-10T14:00:15.000Z",
       "metrics": {
-        "likes": 1091,
+        "likes": 1090,
         "comments": 80
       }
     },
@@ -7565,7 +7565,7 @@
       "url": "https://x.com/i/status/2120167560700383572",
       "published_at": "2026-11-10T14:51:51.000Z",
       "metrics": {
-        "likes": 973,
+        "likes": 972,
         "comments": 43
       }
     },
@@ -7610,7 +7610,7 @@
       "url": "https://x.com/i/status/2120248525254742318",
       "published_at": "2026-11-10T20:13:35.000Z",
       "metrics": {
-        "likes": 300,
+        "likes": 299,
         "comments": 104
       }
     },
@@ -7619,7 +7619,7 @@
       "url": "https://x.com/i/status/2120282133503820150",
       "published_at": "2026-11-10T22:27:08.000Z",
       "metrics": {
-        "likes": 7484,
+        "likes": 7480,
         "comments": 674
       }
     },
@@ -7628,7 +7628,7 @@
       "url": "https://x.com/i/status/2120284261089673376",
       "published_at": "2026-11-10T22:35:35.000Z",
       "metrics": {
-        "likes": 17920,
+        "likes": 17917,
         "comments": 506
       }
     },
@@ -7637,7 +7637,7 @@
       "url": "https://x.com/i/status/2120341251178594532",
       "published_at": "2026-11-11T02:22:02.000Z",
       "metrics": {
-        "likes": 8004,
+        "likes": 8003,
         "comments": 391
       }
     },
