@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:47:17Z",
+  "updated_at": "2026-12-17T21:05:50Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -365,7 +365,7 @@
       "published_at": "2026-11-27T09:15:27Z",
       "metrics": {
         "stars": 0,
-        "forks": 2
+        "forks": 3
       }
     },
     "github:aimarmndz/vibe-gambling": {
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1098,
+        "stars": 1099,
         "forks": 168
       }
     },
@@ -652,7 +652,7 @@
       "url": "https://github.com/anstapnever/one-sweep",
       "published_at": "2026-11-09T12:31:11Z",
       "metrics": {
-        "stars": 28,
+        "stars": 27,
         "forks": 6
       }
     },
@@ -1147,7 +1147,7 @@
       "url": "https://github.com/bridge-mind/apex-formula",
       "published_at": "2026-09-02T17:33:33Z",
       "metrics": {
-        "stars": 12,
+        "stars": 13,
         "forks": 16
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18067,
-        "forks": 1457
+        "stars": 18071,
+        "forks": 1459
       }
     },
     "github:emollick/ai-portals": {
@@ -2137,7 +2137,7 @@
       "url": "https://github.com/felixgollnhuber/t3-office",
       "published_at": "2026-10-13T02:35:40Z",
       "metrics": {
-        "stars": 6,
+        "stars": 7,
         "forks": 2
       }
     },
@@ -4837,7 +4837,7 @@
       "url": "https://github.com/realcodebear/threejs-fable-5.2-all-effort-koi-pond",
       "published_at": "2026-11-12T15:50:36Z",
       "metrics": {
-        "stars": 5,
+        "stars": 6,
         "forks": 1
       }
     },
@@ -6790,7 +6790,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 904,
+        "stars": 905,
         "forks": 38
       }
     },
@@ -6871,7 +6871,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10841,
+        "stars": 10840,
         "forks": 656
       }
     },
@@ -7232,7 +7232,7 @@
       "url": "https://x.com/i/status/2119868968307695818",
       "published_at": "2026-11-09T19:05:21.000Z",
       "metrics": {
-        "likes": 4290,
+        "likes": 4288,
         "comments": 179
       }
     },
@@ -7268,7 +7268,7 @@
       "url": "https://x.com/i/status/2119877065701036047",
       "published_at": "2026-11-09T19:37:32.000Z",
       "metrics": {
-        "likes": 2412,
+        "likes": 2411,
         "comments": 94
       }
     },
@@ -7448,7 +7448,7 @@
       "url": "https://x.com/i/status/2119925633564463609",
       "published_at": "2026-11-09T22:50:32.000Z",
       "metrics": {
-        "likes": 15091,
+        "likes": 15095,
         "comments": 855
       }
     },
@@ -7466,7 +7466,7 @@
       "url": "https://x.com/i/status/2119935331499925557",
       "published_at": "2026-11-09T23:29:04.000Z",
       "metrics": {
-        "likes": 1993,
+        "likes": 1994,
         "comments": 136
       }
     },
@@ -7475,7 +7475,7 @@
       "url": "https://x.com/i/status/2119937977426338283",
       "published_at": "2026-11-09T23:39:35.000Z",
       "metrics": {
-        "likes": 257,
+        "likes": 256,
         "comments": 38
       }
     },
@@ -7601,7 +7601,7 @@
       "url": "https://x.com/i/status/2120238844754923874",
       "published_at": "2026-11-10T19:35:07.000Z",
       "metrics": {
-        "likes": 1829,
+        "likes": 1827,
         "comments": 169
       }
     },
@@ -7619,8 +7619,8 @@
       "url": "https://x.com/i/status/2120282133503820150",
       "published_at": "2026-11-10T22:27:08.000Z",
       "metrics": {
-        "likes": 7481,
-        "comments": 674
+        "likes": 7483,
+        "comments": 673
       }
     },
     "x:2120284261089673376": {
@@ -7628,7 +7628,7 @@
       "url": "https://x.com/i/status/2120284261089673376",
       "published_at": "2026-11-10T22:35:35.000Z",
       "metrics": {
-        "likes": 17920,
+        "likes": 17919,
         "comments": 506
       }
     },
