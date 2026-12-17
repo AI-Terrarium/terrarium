@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T19:28:54Z",
+  "updated_at": "2026-12-17T07:04:56Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1095,
+        "stars": 1097,
         "forks": 168
       }
     },
@@ -743,7 +743,7 @@
       "published_at": "2026-11-12T04:25:02Z",
       "metrics": {
         "stars": 1,
-        "forks": 0
+        "forks": 1
       }
     },
     "github:arnavgupta00/orion": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18054,
-        "forks": 1459
+        "stars": 18060,
+        "forks": 1458
       }
     },
     "github:emollick/ai-portals": {
@@ -2542,7 +2542,7 @@
       "url": "https://github.com/glitchless-gg/glitchless",
       "published_at": "2026-10-21T05:41:06Z",
       "metrics": {
-        "stars": 59,
+        "stars": 60,
         "forks": 4
       }
     },
@@ -2668,8 +2668,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3294,
-        "forks": 376
+        "stars": 3302,
+        "forks": 378
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2803,7 +2803,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 176,
+        "stars": 177,
         "forks": 22
       }
     },
@@ -3020,7 +3020,7 @@
       "published_at": "2026-09-26T00:41:09Z",
       "metrics": {
         "stars": 136,
-        "forks": 52
+        "forks": 53
       }
     },
     "github:jediconcepts/j1-racing": {
@@ -3127,7 +3127,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 199,
+        "stars": 200,
         "forks": 44
       }
     },
@@ -3812,7 +3812,7 @@
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
         "stars": 136,
-        "forks": 68
+        "forks": 67
       }
     },
     "github:maxbol/house-visualizer": {
@@ -4477,7 +4477,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 598,
+        "stars": 600,
         "forks": 93
       }
     },
@@ -4828,7 +4828,7 @@
       "url": "https://github.com/realcodebear/saltline-fable-5.2",
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
-        "stars": 636,
+        "stars": 635,
         "forks": 178
       }
     },
@@ -5584,7 +5584,7 @@
       "url": "https://github.com/starknightt/tiny-planet",
       "published_at": "2026-11-10T13:48:18Z",
       "metrics": {
-        "stars": 6,
+        "stars": 7,
         "forks": 9
       }
     },
@@ -6520,7 +6520,7 @@
       "url": "https://github.com/workdd/context-brain",
       "published_at": "2026-10-29T01:43:22Z",
       "metrics": {
-        "stars": 0,
+        "stars": 1,
         "forks": 0
       }
     },
@@ -6790,7 +6790,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 903,
+        "stars": 904,
         "forks": 38
       }
     },
@@ -6871,7 +6871,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10836,
+        "stars": 10839,
         "forks": 656
       }
     },
@@ -7232,7 +7232,7 @@
       "url": "https://x.com/i/status/2119868968307695818",
       "published_at": "2026-11-09T19:05:21.000Z",
       "metrics": {
-        "likes": 4292,
+        "likes": 4291,
         "comments": 179
       }
     },
@@ -7259,7 +7259,7 @@
       "url": "https://x.com/i/status/2119876449494540554",
       "published_at": "2026-11-09T19:35:05.000Z",
       "metrics": {
-        "likes": 518,
+        "likes": 519,
         "comments": 55
       }
     },
@@ -7331,7 +7331,7 @@
       "url": "https://x.com/i/status/2119902109709537708",
       "published_at": "2026-11-09T21:17:03.000Z",
       "metrics": {
-        "likes": 7077,
+        "likes": 7080,
         "comments": 271
       }
     },
@@ -7448,7 +7448,7 @@
       "url": "https://x.com/i/status/2119925633564463609",
       "published_at": "2026-11-09T22:50:32.000Z",
       "metrics": {
-        "likes": 15090,
+        "likes": 15089,
         "comments": 855
       }
     },
@@ -7466,7 +7466,7 @@
       "url": "https://x.com/i/status/2119935331499925557",
       "published_at": "2026-11-09T23:29:04.000Z",
       "metrics": {
-        "likes": 1992,
+        "likes": 1993,
         "comments": 136
       }
     },
@@ -7502,7 +7502,7 @@
       "url": "https://x.com/i/status/2120010028073771323",
       "published_at": "2026-11-10T04:25:53.000Z",
       "metrics": {
-        "likes": 197,
+        "likes": 194,
         "comments": 11
       }
     },
@@ -7556,7 +7556,7 @@
       "url": "https://x.com/i/status/2120154573356793883",
       "published_at": "2026-11-10T14:00:15.000Z",
       "metrics": {
-        "likes": 1090,
+        "likes": 1089,
         "comments": 80
       }
     },
@@ -7584,7 +7584,7 @@
       "published_at": "2026-11-10T16:32:00.000Z",
       "metrics": {
         "likes": 1448,
-        "comments": 119
+        "comments": 118
       }
     },
     "x:2120223731520040966": {
@@ -7619,7 +7619,7 @@
       "url": "https://x.com/i/status/2120282133503820150",
       "published_at": "2026-11-10T22:27:08.000Z",
       "metrics": {
-        "likes": 7480,
+        "likes": 7482,
         "comments": 674
       }
     },
@@ -7628,7 +7628,7 @@
       "url": "https://x.com/i/status/2120284261089673376",
       "published_at": "2026-11-10T22:35:35.000Z",
       "metrics": {
-        "likes": 17917,
+        "likes": 17919,
         "comments": 506
       }
     },
