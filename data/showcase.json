@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:46:23Z",
+  "updated_at": "2026-12-18T21:05:32Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1099,
+        "stars": 1101,
         "forks": 168
       }
     },
@@ -706,7 +706,7 @@
       "url": "https://github.com/archestack/best-of-ai",
       "published_at": "2026-10-07T17:19:14Z",
       "metrics": {
-        "stars": 15,
+        "stars": 16,
         "forks": 1
       }
     },
@@ -6700,7 +6700,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10849,
+        "stars": 10851,
         "forks": 655
       }
     },
@@ -7028,483 +7028,6 @@
       "metrics": {
         "likes": 5
       }
-    },
-    "x:2119728047754547326": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119728047754547326",
-      "published_at": "2026-11-09T09:45:23.000Z",
-      "metrics": {
-        "likes": 428,
-        "comments": 40
-      }
-    },
-    "x:2119772039037014524": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119772039037014524",
-      "published_at": "2026-11-09T12:40:12.000Z",
-      "metrics": {
-        "likes": 251,
-        "comments": 16
-      }
-    },
-    "x:2119868629491789992": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119868629491789992",
-      "published_at": "2026-11-09T19:04:01.000Z",
-      "metrics": {
-        "likes": 131,
-        "comments": 4
-      }
-    },
-    "x:2119868968307695818": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119868968307695818",
-      "published_at": "2026-11-09T19:05:21.000Z",
-      "metrics": {
-        "likes": 4289,
-        "comments": 179
-      }
-    },
-    "x:2119870965106483384": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119870965106483384",
-      "published_at": "2026-11-09T19:13:18.000Z",
-      "metrics": {
-        "likes": 746,
-        "comments": 52
-      }
-    },
-    "x:2119872098306810226": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119872098306810226",
-      "published_at": "2026-11-09T19:17:48.000Z",
-      "metrics": {
-        "likes": 311,
-        "comments": 15
-      }
-    },
-    "x:2119876449494540554": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119876449494540554",
-      "published_at": "2026-11-09T19:35:05.000Z",
-      "metrics": {
-        "likes": 519,
-        "comments": 55
-      }
-    },
-    "x:2119877065701036047": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119877065701036047",
-      "published_at": "2026-11-09T19:37:32.000Z",
-      "metrics": {
-        "likes": 2411,
-        "comments": 94
-      }
-    },
-    "x:2119887623070077213": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119887623070077213",
-      "published_at": "2026-11-09T20:19:29.000Z",
-      "metrics": {
-        "likes": 3,
-        "comments": 0
-      }
-    },
-    "x:2119894656221958575": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119894656221958575",
-      "published_at": "2026-11-09T20:47:26.000Z",
-      "metrics": {
-        "likes": 5,
-        "comments": 2
-      }
-    },
-    "x:2119897113534529605": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119897113534529605",
-      "published_at": "2026-11-09T20:57:12.000Z",
-      "metrics": {
-        "likes": 590,
-        "comments": 24
-      }
-    },
-    "x:2119900487688622171": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119900487688622171",
-      "published_at": "2026-11-09T21:10:36.000Z",
-      "metrics": {
-        "likes": 333,
-        "comments": 37
-      }
-    },
-    "x:2119900775727902732": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119900775727902732",
-      "published_at": "2026-11-09T21:11:45.000Z",
-      "metrics": {
-        "likes": 43,
-        "comments": 5
-      }
-    },
-    "x:2119901658394358005": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119901658394358005",
-      "published_at": "2026-11-09T21:15:15.000Z",
-      "metrics": {
-        "likes": 144,
-        "comments": 25
-      }
-    },
-    "x:2119902109709537708": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119902109709537708",
-      "published_at": "2026-11-09T21:17:03.000Z",
-      "metrics": {
-        "likes": 7077,
-        "comments": 271
-      }
-    },
-    "x:2119904269235277978": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119904269235277978",
-      "published_at": "2026-11-09T21:25:38.000Z",
-      "metrics": {
-        "likes": 55,
-        "comments": 6
-      }
-    },
-    "x:2119905141822484595": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119905141822484595",
-      "published_at": "2026-11-09T21:29:06.000Z",
-      "metrics": {
-        "likes": 68,
-        "comments": 11
-      }
-    },
-    "x:2119906202330988961": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119906202330988961",
-      "published_at": "2026-11-09T21:33:19.000Z",
-      "metrics": {
-        "likes": 3,
-        "comments": 3
-      }
-    },
-    "x:2119906486017307074": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119906486017307074",
-      "published_at": "2026-11-09T21:34:26.000Z",
-      "metrics": {
-        "likes": 0,
-        "comments": 0
-      }
-    },
-    "x:2119907841599496421": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119907841599496421",
-      "published_at": "2026-11-09T21:39:50.000Z",
-      "metrics": {
-        "likes": 103,
-        "comments": 3
-      }
-    },
-    "x:2119908486880342326": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119908486880342326",
-      "published_at": "2026-11-09T21:42:23.000Z",
-      "metrics": {
-        "likes": 74,
-        "comments": 6
-      }
-    },
-    "x:2119909017216491720": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119909017216491720",
-      "published_at": "2026-11-09T21:44:30.000Z",
-      "metrics": {
-        "likes": 6,
-        "comments": 0
-      }
-    },
-    "x:2119909780269785332": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119909780269785332",
-      "published_at": "2026-11-09T21:47:32.000Z",
-      "metrics": {
-        "likes": 14,
-        "comments": 6
-      }
-    },
-    "x:2119910055990505730": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119910055990505730",
-      "published_at": "2026-11-09T21:48:38.000Z",
-      "metrics": {
-        "likes": 9,
-        "comments": 0
-      }
-    },
-    "x:2119910195325481026": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119910195325481026",
-      "published_at": "2026-11-09T21:49:11.000Z",
-      "metrics": {
-        "likes": 1035,
-        "comments": 139
-      }
-    },
-    "x:2119915123070644263": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119915123070644263",
-      "published_at": "2026-11-09T22:08:46.000Z",
-      "metrics": {
-        "likes": 115,
-        "comments": 5
-      }
-    },
-    "x:2119918307457577163": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119918307457577163",
-      "published_at": "2026-11-09T22:21:25.000Z",
-      "metrics": {
-        "likes": 1970,
-        "comments": 227
-      }
-    },
-    "x:2119925633564463609": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119925633564463609",
-      "published_at": "2026-11-09T22:50:32.000Z",
-      "metrics": {
-        "likes": 15090,
-        "comments": 855
-      }
-    },
-    "x:2119927838321328577": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119927838321328577",
-      "published_at": "2026-11-09T22:59:17.000Z",
-      "metrics": {
-        "likes": 181,
-        "comments": 20
-      }
-    },
-    "x:2119935331499925557": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119935331499925557",
-      "published_at": "2026-11-09T23:29:04.000Z",
-      "metrics": {
-        "likes": 1994,
-        "comments": 136
-      }
-    },
-    "x:2119937977426338283": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119937977426338283",
-      "published_at": "2026-11-09T23:39:35.000Z",
-      "metrics": {
-        "likes": 256,
-        "comments": 38
-      }
-    },
-    "x:2119966127149429093": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2119966127149429093",
-      "published_at": "2026-11-10T01:31:26.000Z",
-      "metrics": {
-        "likes": 96,
-        "comments": 10
-      }
-    },
-    "x:2120007830065614926": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120007830065614926",
-      "published_at": "2026-11-10T04:17:09.000Z",
-      "metrics": {
-        "likes": 244,
-        "comments": 47
-      }
-    },
-    "x:2120010028073771323": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120010028073771323",
-      "published_at": "2026-11-10T04:25:53.000Z",
-      "metrics": {
-        "likes": 190,
-        "comments": 11
-      }
-    },
-    "x:2120010936584945922": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120010936584945922",
-      "published_at": "2026-11-10T04:29:29.000Z",
-      "metrics": {
-        "likes": 693,
-        "comments": 66
-      }
-    },
-    "x:2120017467812778053": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120017467812778053",
-      "published_at": "2026-11-10T04:55:27.000Z",
-      "metrics": {
-        "likes": 5,
-        "comments": 2
-      }
-    },
-    "x:2120020469487440210": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120020469487440210",
-      "published_at": "2026-11-10T05:07:22.000Z",
-      "metrics": {
-        "likes": 161,
-        "comments": 24
-      }
-    },
-    "x:2120025125076844785": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120025125076844785",
-      "published_at": "2026-11-10T05:25:52.000Z",
-      "metrics": {
-        "likes": 18,
-        "comments": 10
-      }
-    },
-    "x:2120030097004777937": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120030097004777937",
-      "published_at": "2026-11-10T05:45:38.000Z",
-      "metrics": {
-        "likes": 154,
-        "comments": 24
-      }
-    },
-    "x:2120154573356793883": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120154573356793883",
-      "published_at": "2026-11-10T14:00:15.000Z",
-      "metrics": {
-        "likes": 1088,
-        "comments": 80
-      }
-    },
-    "x:2120167560700383572": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120167560700383572",
-      "published_at": "2026-11-10T14:51:51.000Z",
-      "metrics": {
-        "likes": 972,
-        "comments": 43
-      }
-    },
-    "x:2120184709732823356": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120184709732823356",
-      "published_at": "2026-11-10T16:00:00.000Z",
-      "metrics": {
-        "likes": 7,
-        "comments": 4
-      }
-    },
-    "x:2120192761542615271": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120192761542615271",
-      "published_at": "2026-11-10T16:32:00.000Z",
-      "metrics": {
-        "likes": 1447,
-        "comments": 118
-      }
-    },
-    "x:2120223731520040966": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120223731520040966",
-      "published_at": "2026-11-10T18:35:04.000Z",
-      "metrics": {
-        "likes": 576,
-        "comments": 38
-      }
-    },
-    "x:2120238844754923874": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120238844754923874",
-      "published_at": "2026-11-10T19:35:07.000Z",
-      "metrics": {
-        "likes": 1827,
-        "comments": 169
-      }
-    },
-    "x:2120248525254742318": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120248525254742318",
-      "published_at": "2026-11-10T20:13:35.000Z",
-      "metrics": {
-        "likes": 299,
-        "comments": 104
-      }
-    },
-    "x:2120282133503820150": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120282133503820150",
-      "published_at": "2026-11-10T22:27:08.000Z",
-      "metrics": {
-        "likes": 7483,
-        "comments": 673
-      }
-    },
-    "x:2120284261089673376": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120284261089673376",
-      "published_at": "2026-11-10T22:35:35.000Z",
-      "metrics": {
-        "likes": 17916,
-        "comments": 507
-      }
-    },
-    "x:2120341251178594532": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120341251178594532",
-      "published_at": "2026-11-11T02:22:02.000Z",
-      "metrics": {
-        "likes": 8001,
-        "comments": 391
-      }
-    },
-    "x:2120374208043876422": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120374208043876422",
-      "published_at": "2026-11-11T04:33:00.000Z",
-      "metrics": {
-        "likes": 54,
-        "comments": 12
-      }
-    },
-    "x:2120378493729222700": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120378493729222700",
-      "published_at": "2026-11-11T04:50:02.000Z",
-      "metrics": {
-        "likes": 82,
-        "comments": 14
-      }
-    },
-    "x:2120383046239285264": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120383046239285264",
-      "published_at": "2026-11-11T05:08:07.000Z",
-      "metrics": {
-        "likes": 20,
-        "comments": 33
-      }
-    },
-    "x:2120383332722905400": {
-      "platform": "x",
-      "url": "https://x.com/i/status/2120383332722905400",
-      "published_at": "2026-11-11T05:09:15.000Z",
-      "metrics": {
-        "likes": 158,
-        "comments": 16
-      }
     }
   },
   "unavailable": [
@@ -7674,6 +7197,218 @@
     },
     {
       "source": "reddit:1xt2kax",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119728047754547326",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119772039037014524",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119868629491789992",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119868968307695818",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119870965106483384",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119872098306810226",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119876449494540554",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119877065701036047",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119887623070077213",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119894656221958575",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119897113534529605",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119900487688622171",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119900775727902732",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119901658394358005",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119902109709537708",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119904269235277978",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119905141822484595",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119906202330988961",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119906486017307074",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119907841599496421",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119908486880342326",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119909017216491720",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119909780269785332",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119910055990505730",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119910195325481026",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119915123070644263",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119918307457577163",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119925633564463609",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119927838321328577",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119935331499925557",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119937977426338283",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2119966127149429093",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120007830065614926",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120010028073771323",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120010936584945922",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120017467812778053",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120020469487440210",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120025125076844785",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120030097004777937",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120154573356793883",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120167560700383572",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120184709732823356",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120192761542615271",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120223731520040966",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120238844754923874",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120248525254742318",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120282133503820150",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120284261089673376",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120341251178594532",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120374208043876422",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120378493729222700",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120383046239285264",
+      "reason": "HTTPError"
+    },
+    {
+      "source": "x:2120383332722905400",
       "reason": "HTTPError"
     },
     {
