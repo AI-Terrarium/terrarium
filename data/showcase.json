@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:05:50Z",
+  "updated_at": "2026-12-18T06:28:27Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -184,7 +184,7 @@
       "url": "https://github.com/aaen-studios/loom",
       "published_at": "2026-09-15T15:50:54Z",
       "metrics": {
-        "stars": 10,
+        "stars": 11,
         "forks": 3
       }
     },
@@ -1147,7 +1147,7 @@
       "url": "https://github.com/bridge-mind/apex-formula",
       "published_at": "2026-09-02T17:33:33Z",
       "metrics": {
-        "stars": 13,
+        "stars": 14,
         "forks": 16
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18071,
-        "forks": 1459
+        "stars": 18074,
+        "forks": 1462
       }
     },
     "github:emollick/ai-portals": {
@@ -2283,177 +2283,6 @@
       "metrics": {
         "stars": 0,
         "forks": 1
-      }
-    },
-    "github:furkiozknn/bogaz-vapuru": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/bogaz-vapuru",
-      "published_at": "2026-10-27T00:34:57Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/carsi-kacisi": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/carsi-kacisi",
-      "published_at": "2026-10-27T13:57:43Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/cini-ustasi": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/cini-ustasi",
-      "published_at": "2026-10-27T03:55:19Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/dolmus": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/dolmus",
-      "published_at": "2026-10-26T14:53:22Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/ebru": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/ebru",
-      "published_at": "2026-10-27T13:57:20Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/hamsi": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/hamsi",
-      "published_at": "2026-10-27T17:59:37Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/kale-savunmasi": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/kale-savunmasi",
-      "published_at": "2026-10-27T03:54:50Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/kapadokya-balonu": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/kapadokya-balonu",
-      "published_at": "2026-10-27T13:57:07Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 1
-      }
-    },
-    "github:furkiozknn/karagoz": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/karagoz",
-      "published_at": "2026-10-27T00:35:19Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/kervan": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/kervan",
-      "published_at": "2026-10-26T14:53:08Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/kirkpinar": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/kirkpinar",
-      "published_at": "2026-10-27T13:57:31Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/lale-bahcesi": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/lale-bahcesi",
-      "published_at": "2026-10-27T00:35:31Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/marti": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/marti",
-      "published_at": "2026-10-27T03:55:32Z",
-      "metrics": {
-        "stars": 1,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/mehter": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/mehter",
-      "published_at": "2026-10-26T14:53:49Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/mimar-sinan": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/mimar-sinan",
-      "published_at": "2026-10-27T18:27:15Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/pamukkale": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/pamukkale",
-      "published_at": "2026-10-27T17:59:49Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    "github:furkiozknn/peri-golf": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/peri-golf",
-      "published_at": "2026-10-26T14:53:36Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 4
-      }
-    },
-    "github:furkiozknn/simit-firini": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/simit-firini",
-      "published_at": "2026-10-27T00:35:08Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 3
-      }
-    },
-    "github:furkiozknn/topkapi-gecesi": {
-      "platform": "github",
-      "url": "https://github.com/furkiozknn/topkapi-gecesi",
-      "published_at": "2026-10-27T17:59:25Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
       }
     },
     "github:fxrcred/surveyors-cabin": {
@@ -2803,7 +2632,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 179,
+        "stars": 178,
         "forks": 22
       }
     },
@@ -3127,7 +2956,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 201,
+        "stars": 202,
         "forks": 44
       }
     },
@@ -3344,7 +3173,7 @@
       "published_at": "2026-10-28T12:30:47Z",
       "metrics": {
         "stars": 324,
-        "forks": 144
+        "forks": 145
       }
     },
     "github:khanmjk/fable51_hourglass": {
@@ -3811,7 +3640,7 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 136,
+        "stars": 135,
         "forks": 68
       }
     },
@@ -4477,7 +4306,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 603,
+        "stars": 605,
         "forks": 95
       }
     },
@@ -4847,7 +4676,7 @@
       "published_at": "2026-05-05T05:11:09Z",
       "metrics": {
         "stars": 9,
-        "forks": 2
+        "forks": 3
       }
     },
     "github:rengbas99/storycraft-3d": {
@@ -5882,7 +5711,7 @@
       "published_at": "2026-09-23T18:07:18Z",
       "metrics": {
         "stars": 12,
-        "forks": 8
+        "forks": 9
       }
     },
     "github:tanuu5/out-of-the-box": {
@@ -5945,7 +5774,7 @@
       "published_at": "2026-09-27T06:19:58Z",
       "metrics": {
         "stars": 0,
-        "forks": 1
+        "forks": 2
       }
     },
     "github:tanuu5/trailscape": {
@@ -6790,7 +6619,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 905,
+        "stars": 906,
         "forks": 38
       }
     },
@@ -6844,7 +6673,7 @@
       "url": "https://github.com/zenojz/shibuya-rain-walk",
       "published_at": "2026-10-22T11:31:18Z",
       "metrics": {
-        "stars": 6,
+        "stars": 7,
         "forks": 1
       }
     },
@@ -6871,7 +6700,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10840,
+        "stars": 10844,
         "forks": 656
       }
     },
@@ -7232,7 +7061,7 @@
       "url": "https://x.com/i/status/2119868968307695818",
       "published_at": "2026-11-09T19:05:21.000Z",
       "metrics": {
-        "likes": 4288,
+        "likes": 4289,
         "comments": 179
       }
     },
@@ -7268,7 +7097,7 @@
       "url": "https://x.com/i/status/2119877065701036047",
       "published_at": "2026-11-09T19:37:32.000Z",
       "metrics": {
-        "likes": 2411,
+        "likes": 2412,
         "comments": 94
       }
     },
@@ -7376,7 +7205,7 @@
       "url": "https://x.com/i/status/2119907841599496421",
       "published_at": "2026-11-09T21:39:50.000Z",
       "metrics": {
-        "likes": 104,
+        "likes": 103,
         "comments": 3
       }
     },
@@ -7448,7 +7277,7 @@
       "url": "https://x.com/i/status/2119925633564463609",
       "published_at": "2026-11-09T22:50:32.000Z",
       "metrics": {
-        "likes": 15095,
+        "likes": 15091,
         "comments": 855
       }
     },
@@ -7466,7 +7295,7 @@
       "url": "https://x.com/i/status/2119935331499925557",
       "published_at": "2026-11-09T23:29:04.000Z",
       "metrics": {
-        "likes": 1994,
+        "likes": 1993,
         "comments": 136
       }
     },
@@ -7502,7 +7331,7 @@
       "url": "https://x.com/i/status/2120010028073771323",
       "published_at": "2026-11-10T04:25:53.000Z",
       "metrics": {
-        "likes": 192,
+        "likes": 191,
         "comments": 11
       }
     },
@@ -7628,8 +7457,8 @@
       "url": "https://x.com/i/status/2120284261089673376",
       "published_at": "2026-11-10T22:35:35.000Z",
       "metrics": {
-        "likes": 17919,
-        "comments": 506
+        "likes": 17917,
+        "comments": 507
       }
     },
     "x:2120341251178594532": {
@@ -7637,7 +7466,7 @@
       "url": "https://x.com/i/status/2120341251178594532",
       "published_at": "2026-11-11T02:22:02.000Z",
       "metrics": {
-        "likes": 8001,
+        "likes": 8000,
         "comments": 391
       }
     },
@@ -7705,6 +7534,82 @@
     },
     {
       "source": "github:expertx221/aethereye",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/bogaz-vapuru",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/carsi-kacisi",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/cini-ustasi",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/dolmus",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/ebru",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/hamsi",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/kale-savunmasi",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/kapadokya-balonu",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/karagoz",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/kervan",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/kirkpinar",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/lale-bahcesi",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/marti",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/mehter",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/mimar-sinan",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/pamukkale",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/peri-golf",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/simit-firini",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:furkiozknn/topkapi-gecesi",
       "reason": "Not public or not found"
     },
     {
