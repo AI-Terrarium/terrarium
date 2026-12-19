@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T06:05:23Z",
+  "updated_at": "2026-12-19T15:00:31Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,8 +490,8 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1103,
-        "forks": 168
+        "stars": 1104,
+        "forks": 170
       }
     },
     "github:allocsys/madmcp-orchestration-viz": {
@@ -652,7 +652,7 @@
       "url": "https://github.com/anstapnever/one-sweep",
       "published_at": "2026-11-09T12:31:11Z",
       "metrics": {
-        "stars": 27,
+        "stars": 28,
         "forks": 6
       }
     },
@@ -1535,7 +1535,7 @@
       "published_at": "2026-11-12T09:58:36Z",
       "metrics": {
         "stars": 9,
-        "forks": 2
+        "forks": 3
       }
     },
     "github:cyb3rcricket/the-wizard": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18078,
-        "forks": 1465
+        "stars": 18083,
+        "forks": 1467
       }
     },
     "github:emollick/ai-portals": {
@@ -2497,7 +2497,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3316,
+        "stars": 3323,
         "forks": 379
       }
     },
@@ -3388,7 +3388,7 @@
       "url": "https://github.com/leonxlnx/unsung-vale",
       "published_at": "2026-11-12T03:30:20Z",
       "metrics": {
-        "stars": 14,
+        "stars": 15,
         "forks": 11
       }
     },
@@ -4306,7 +4306,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 606,
+        "stars": 607,
         "forks": 96
       }
     },
@@ -4657,7 +4657,7 @@
       "url": "https://github.com/realcodebear/saltline-fable-5.2",
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
-        "stars": 638,
+        "stars": 639,
         "forks": 179
       }
     },
@@ -4694,7 +4694,7 @@
       "published_at": "2026-11-28T07:47:23Z",
       "metrics": {
         "stars": 4,
-        "forks": 5
+        "forks": 6
       }
     },
     "github:retrocodes12/ultracraft": {
@@ -6619,7 +6619,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 911,
+        "stars": 912,
         "forks": 38
       }
     },
@@ -6700,7 +6700,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10857,
+        "stars": 10862,
         "forks": 655
       }
     },
