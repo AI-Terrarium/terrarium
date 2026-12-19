@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:05:32Z",
+  "updated_at": "2026-12-19T06:05:23Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1101,
+        "stars": 1103,
         "forks": 168
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18076,
-        "forks": 1462
+        "stars": 18078,
+        "forks": 1465
       }
     },
     "github:emollick/ai-portals": {
@@ -2497,8 +2497,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3309,
-        "forks": 378
+        "stars": 3316,
+        "forks": 379
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2956,8 +2956,8 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 202,
-        "forks": 44
+        "stars": 204,
+        "forks": 45
       }
     },
     "github:jkobierczynski/hologram-interference-bench": {
@@ -3172,7 +3172,7 @@
       "url": "https://github.com/khanh020905/my-office",
       "published_at": "2026-10-28T12:30:47Z",
       "metrics": {
-        "stars": 324,
+        "stars": 325,
         "forks": 145
       }
     },
@@ -3379,7 +3379,7 @@
       "url": "https://github.com/leonxlnx/golden-temple",
       "published_at": "2026-10-15T08:48:25Z",
       "metrics": {
-        "stars": 161,
+        "stars": 162,
         "forks": 26
       }
     },
@@ -4306,7 +4306,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 605,
+        "stars": 606,
         "forks": 96
       }
     },
@@ -6700,7 +6700,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10851,
+        "stars": 10857,
         "forks": 655
       }
     },
