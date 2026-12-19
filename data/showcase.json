@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T15:00:31Z",
+  "updated_at": "2026-12-19T20:14:04Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -1147,7 +1147,7 @@
       "url": "https://github.com/bridge-mind/apex-formula",
       "published_at": "2026-09-02T17:33:33Z",
       "metrics": {
-        "stars": 14,
+        "stars": 15,
         "forks": 16
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18083,
-        "forks": 1467
+        "stars": 18085,
+        "forks": 1468
       }
     },
     "github:emollick/ai-portals": {
@@ -2497,7 +2497,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3323,
+        "stars": 3324,
         "forks": 379
       }
     },
@@ -2956,7 +2956,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 204,
+        "stars": 205,
         "forks": 45
       }
     },
@@ -3352,7 +3352,7 @@
       "url": "https://github.com/leereilly/rubiks-rubrics",
       "published_at": "2026-06-10T22:41:02Z",
       "metrics": {
-        "stars": 30,
+        "stars": 31,
         "forks": 10
       }
     },
@@ -4306,7 +4306,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 607,
+        "stars": 608,
         "forks": 96
       }
     },
@@ -6619,7 +6619,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 912,
+        "stars": 913,
         "forks": 38
       }
     },
@@ -6700,7 +6700,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10862,
+        "stars": 10864,
         "forks": 655
       }
     },
