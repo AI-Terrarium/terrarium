@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T06:04:27Z",
+  "updated_at": "2026-12-20T15:15:08Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1104,
+        "stars": 1106,
         "forks": 170
       }
     },
@@ -1147,7 +1147,7 @@
       "url": "https://github.com/bridge-mind/apex-formula",
       "published_at": "2026-09-02T17:33:33Z",
       "metrics": {
-        "stars": 15,
+        "stars": 16,
         "forks": 16
       }
     },
@@ -1949,7 +1949,7 @@
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
         "stars": 18087,
-        "forks": 1468
+        "forks": 1470
       }
     },
     "github:emollick/ai-portals": {
@@ -2497,7 +2497,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3332,
+        "stars": 3336,
         "forks": 381
       }
     },
@@ -2632,8 +2632,8 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 180,
-        "forks": 23
+        "stars": 182,
+        "forks": 24
       }
     },
     "github:ibitlab/pub-hooks-for-pictures": {
@@ -2731,7 +2731,7 @@
       "url": "https://github.com/ishraq21/skyborne",
       "published_at": "2026-10-06T09:26:20Z",
       "metrics": {
-        "stars": 23,
+        "stars": 24,
         "forks": 3
       }
     },
@@ -2956,7 +2956,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 205,
+        "stars": 206,
         "forks": 45
       }
     },
@@ -3379,7 +3379,7 @@
       "url": "https://github.com/leonxlnx/golden-temple",
       "published_at": "2026-10-15T08:48:25Z",
       "metrics": {
-        "stars": 162,
+        "stars": 161,
         "forks": 26
       }
     },
@@ -3901,7 +3901,7 @@
       "url": "https://github.com/mrpawelcz/planwalk",
       "published_at": "2026-10-23T10:55:13Z",
       "metrics": {
-        "stars": 3,
+        "stars": 4,
         "forks": 0
       }
     },
@@ -4297,7 +4297,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 611,
+        "stars": 614,
         "forks": 97
       }
     },
@@ -6610,7 +6610,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 916,
+        "stars": 917,
         "forks": 38
       }
     },
@@ -6655,7 +6655,7 @@
       "url": "https://github.com/zeeshan020dev/interactive-3d-particle-system",
       "published_at": "2025-12-25T13:47:49Z",
       "metrics": {
-        "stars": 22,
+        "stars": 23,
         "forks": 5
       }
     },
@@ -6691,8 +6691,8 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10865,
-        "forks": 656
+        "stars": 10863,
+        "forks": 657
       }
     },
     "github:zhushen12580/prs-please": {
