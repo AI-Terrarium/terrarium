@@ -24,20 +24,20 @@
 
 <p align="center"><a href="#showcase-links"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/showcase.webp"><img src="../../assets/showcase.gif" width="100%" alt="Terrarium · 人気"></picture></a></p>
 
-<p align="center"><sub>人気データ更新：2026-12-19 20:14 UTC · 8 時間ごとに更新予定</sub></p>
+<p align="center"><sub>人気データ更新：2026-12-20 06:04 UTC · 8 時間ごとに更新予定</sub></p>
 
 <a name="showcase-links"></a>
 
 <table><tr>
-<td width="25%" valign="top"><b>01 · <a href="https://anipixels.itch.io/crisp-icons-free">magictools</a></b><br><sub><a href="https://github.com/ellisonleao/magictools">GitHub · 18,085 Star · 1,468 Fork</a></sub></td>
-<td width="25%" valign="top"><b>02 · <a href="https://dsh-market.com">dsh-web</a></b><br><sub><a href="https://github.com/zhu1090093659/dsh-web">GitHub · 10,864 Star · 655 Fork</a></sub></td>
-<td width="25%" valign="top"><b>03 · <a href="https://harleycoops.github.io/Math-To-Manim/">Math To Manim</a></b><br><sub><a href="https://github.com/harleycoops/math-to-manim">GitHub · 3,324 Star · 379 Fork</a></sub></td>
+<td width="25%" valign="top"><b>01 · <a href="https://anipixels.itch.io/crisp-icons-free">magictools</a></b><br><sub><a href="https://github.com/ellisonleao/magictools">GitHub · 18,087 Star · 1,468 Fork</a></sub></td>
+<td width="25%" valign="top"><b>02 · <a href="https://dsh-market.com">dsh-web</a></b><br><sub><a href="https://github.com/zhu1090093659/dsh-web">GitHub · 10,865 Star · 656 Fork</a></sub></td>
+<td width="25%" valign="top"><b>03 · <a href="https://harleycoops.github.io/Math-To-Manim/">Math To Manim</a></b><br><sub><a href="https://github.com/harleycoops/math-to-manim">GitHub · 3,332 Star · 381 Fork</a></sub></td>
 <td width="25%" valign="top"><b>04 · <a href="https://denova-ai.com/zh-CN">denova</a></b><br><sub><a href="https://github.com/alfredxw/denova">GitHub · 1,104 Star · 170 Fork</a></sub></td>
 </tr></table>
 
 <details><summary>データの出典と並び順</summary>
 
-公開の「いいね」や Star などの支持数で並べ、同数の場合のみコメントや共有数を使います。再生数は別に表示。各プラットフォームで最も支持された投稿を採用し、同じ出典は重複表示しません。 784 件の出典 · 3 プラットフォーム · 98 件は未取得 <a href="../../data/showcase.json">データを見る</a> · <a href="../../scripts/SHOWCASE.md">集計方法</a>
+公開の「いいね」や Star などの支持数で並べ、同数の場合のみコメントや共有数を使います。再生数は別に表示。各プラットフォームで最も支持された投稿を採用し、同じ出典は重複表示しません。 783 件の出典 · 3 プラットフォーム · 99 件は未取得 <a href="../../data/showcase.json">データを見る</a> · <a href="../../scripts/SHOWCASE.md">集計方法</a>
 
 </details>
 

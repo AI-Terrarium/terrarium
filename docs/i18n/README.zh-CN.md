@@ -24,20 +24,20 @@
 
 <p align="center"><a href="#showcase-links"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/showcase.webp"><img src="../../assets/showcase.gif" width="100%" alt="Terrarium · 最热"></picture></a></p>
 
-<p align="center"><sub>热度同步：2026-12-19 20:14 UTC · 计划每 8 小时刷新</sub></p>
+<p align="center"><sub>热度同步：2026-12-20 06:04 UTC · 计划每 8 小时刷新</sub></p>
 
 <a name="showcase-links"></a>
 
 <table><tr>
-<td width="25%" valign="top"><b>01 · <a href="https://anipixels.itch.io/crisp-icons-free">magictools</a></b><br><sub><a href="https://github.com/ellisonleao/magictools">GitHub · 18,085 Star · 1,468 Fork</a></sub></td>
-<td width="25%" valign="top"><b>02 · <a href="https://dsh-market.com">dsh-web</a></b><br><sub><a href="https://github.com/zhu1090093659/dsh-web">GitHub · 10,864 Star · 655 Fork</a></sub></td>
-<td width="25%" valign="top"><b>03 · <a href="https://harleycoops.github.io/Math-To-Manim/">Math To Manim</a></b><br><sub><a href="https://github.com/harleycoops/math-to-manim">GitHub · 3,324 Star · 379 Fork</a></sub></td>
+<td width="25%" valign="top"><b>01 · <a href="https://anipixels.itch.io/crisp-icons-free">magictools</a></b><br><sub><a href="https://github.com/ellisonleao/magictools">GitHub · 18,087 Star · 1,468 Fork</a></sub></td>
+<td width="25%" valign="top"><b>02 · <a href="https://dsh-market.com">dsh-web</a></b><br><sub><a href="https://github.com/zhu1090093659/dsh-web">GitHub · 10,865 Star · 656 Fork</a></sub></td>
+<td width="25%" valign="top"><b>03 · <a href="https://harleycoops.github.io/Math-To-Manim/">Math To Manim</a></b><br><sub><a href="https://github.com/harleycoops/math-to-manim">GitHub · 3,332 Star · 381 Fork</a></sub></td>
 <td width="25%" valign="top"><b>04 · <a href="https://denova-ai.com/zh-CN">denova</a></b><br><sub><a href="https://github.com/alfredxw/denova">GitHub · 1,104 Star · 170 Fork</a></sub></td>
 </tr></table>
 
 <details><summary>榜单来源与排序</summary>
 
-按公开点赞、Star 等支持数排序；评论、转发等仅用于同分排序，播放量单独展示。同一平台取支持数最高的帖子，同一来源不重复展示。 784 个来源 · 3 个平台 · 98 个来源未获取 <a href="../../data/showcase.json">查看数据</a> · <a href="../../scripts/SHOWCASE.md">计算说明</a>
+按公开点赞、Star 等支持数排序；评论、转发等仅用于同分排序，播放量单独展示。同一平台取支持数最高的帖子，同一来源不重复展示。 783 个来源 · 3 个平台 · 99 个来源未获取 <a href="../../data/showcase.json">查看数据</a> · <a href="../../scripts/SHOWCASE.md">计算说明</a>
 
 </details>
 
