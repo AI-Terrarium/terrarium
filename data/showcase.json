@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T15:15:08Z",
+  "updated_at": "2026-12-20T20:35:25Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -140,7 +140,7 @@
       "published_at": "2025-12-14T11:44:24Z",
       "metrics": {
         "stars": 0,
-        "forks": 1
+        "forks": 2
       }
     },
     "github:8533502-dev/image-particle-fx": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18087,
-        "forks": 1470
+        "stars": 18091,
+        "forks": 1471
       }
     },
     "github:emollick/ai-portals": {
@@ -2497,7 +2497,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3336,
+        "stars": 3337,
         "forks": 381
       }
     },
@@ -2632,7 +2632,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 182,
+        "stars": 183,
         "forks": 24
       }
     },
@@ -2956,7 +2956,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 206,
+        "stars": 207,
         "forks": 45
       }
     },
@@ -3631,7 +3631,7 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 135,
+        "stars": 134,
         "forks": 69
       }
     },
@@ -5359,7 +5359,7 @@
       "url": "https://github.com/squall01337/abyssal-ocean",
       "published_at": "2026-08-18T09:59:12Z",
       "metrics": {
-        "stars": 61,
+        "stars": 62,
         "forks": 10
       }
     },
@@ -6610,8 +6610,8 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 917,
-        "forks": 38
+        "stars": 918,
+        "forks": 39
       }
     },
     "github:yuyang2230/saltline-resort-island": {
@@ -6691,7 +6691,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10863,
+        "stars": 10865,
         "forks": 657
       }
     },
