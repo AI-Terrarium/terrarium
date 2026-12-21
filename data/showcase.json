@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:06:53Z",
+  "updated_at": "2026-12-21T18:51:56Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -365,7 +365,7 @@
       "published_at": "2026-11-27T09:15:27Z",
       "metrics": {
         "stars": 0,
-        "forks": 3
+        "forks": 4
       }
     },
     "github:aimarmndz/vibe-gambling": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18094,
-        "forks": 1474
+        "stars": 18097,
+        "forks": 1477
       }
     },
     "github:emollick/ai-portals": {
@@ -2497,7 +2497,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3341,
+        "stars": 3353,
         "forks": 381
       }
     },
@@ -3163,7 +3163,7 @@
       "url": "https://github.com/khalidabdi1/factory",
       "published_at": "2026-10-04T19:41:49Z",
       "metrics": {
-        "stars": 170,
+        "stars": 171,
         "forks": 28
       }
     },
@@ -3272,7 +3272,7 @@
       "published_at": "2026-10-05T07:21:09Z",
       "metrics": {
         "stars": 23,
-        "forks": 10
+        "forks": 11
       }
     },
     "github:krowawui/3d-rubik-s-cube-game": {
@@ -3631,8 +3631,8 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 135,
-        "forks": 69
+        "stars": 137,
+        "forks": 70
       }
     },
     "github:maxbol/house-visualizer": {
@@ -3748,7 +3748,7 @@
       "url": "https://github.com/miaai-lab/claude-fable-5.2-html-files",
       "published_at": "2026-11-09T22:28:22Z",
       "metrics": {
-        "stars": 150,
+        "stars": 149,
         "forks": 33
       }
     },
@@ -4117,7 +4117,7 @@
       "url": "https://github.com/niaonao/pelecanus",
       "published_at": "2026-09-11T06:35:52Z",
       "metrics": {
-        "stars": 71,
+        "stars": 72,
         "forks": 7
       }
     },
@@ -4297,8 +4297,8 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 619,
-        "forks": 97
+        "stars": 645,
+        "forks": 101
       }
     },
     "github:oplosy/space": {
@@ -4648,8 +4648,8 @@
       "url": "https://github.com/realcodebear/saltline-fable-5.2",
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
-        "stars": 640,
-        "forks": 179
+        "stars": 641,
+        "forks": 178
       }
     },
     "github:realcodebear/threejs-fable-5.2-all-effort-koi-pond": {
@@ -6440,7 +6440,7 @@
       "published_at": "2026-09-22T09:59:37Z",
       "metrics": {
         "stars": 58,
-        "forks": 24
+        "forks": 25
       }
     },
     "github:y-migita/villa-savoye-fable": {
@@ -6691,8 +6691,8 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10865,
-        "forks": 657
+        "stars": 10869,
+        "forks": 658
       }
     },
     "github:zhushen12580/prs-please": {
