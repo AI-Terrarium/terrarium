@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T20:35:25Z",
+  "updated_at": "2026-12-21T07:06:53Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -49,7 +49,7 @@
       "url": "https://github.com/0xcodez/sunshower",
       "published_at": "2026-11-03T16:46:31Z",
       "metrics": {
-        "stars": 33,
+        "stars": 32,
         "forks": 6
       }
     },
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1106,
+        "stars": 1107,
         "forks": 170
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18091,
-        "forks": 1471
+        "stars": 18094,
+        "forks": 1474
       }
     },
     "github:emollick/ai-portals": {
@@ -2497,7 +2497,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3337,
+        "stars": 3341,
         "forks": 381
       }
     },
@@ -2632,7 +2632,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 183,
+        "stars": 187,
         "forks": 24
       }
     },
@@ -2956,7 +2956,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 207,
+        "stars": 208,
         "forks": 45
       }
     },
@@ -3343,7 +3343,7 @@
       "url": "https://github.com/lauramionel/cayley-flight-simulator",
       "published_at": "2026-11-11T12:17:46Z",
       "metrics": {
-        "stars": 13,
+        "stars": 14,
         "forks": 9
       }
     },
@@ -3559,8 +3559,8 @@
       "url": "https://github.com/makerjackie/yarn-planet",
       "published_at": "2026-10-20T05:58:18Z",
       "metrics": {
-        "stars": 28,
-        "forks": 8
+        "stars": 29,
+        "forks": 9
       }
     },
     "github:manaiakalani/catchbugswithmax": {
@@ -3631,7 +3631,7 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 134,
+        "stars": 135,
         "forks": 69
       }
     },
@@ -4297,7 +4297,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 614,
+        "stars": 619,
         "forks": 97
       }
     },
@@ -4622,7 +4622,7 @@
       "published_at": "2026-10-17T18:56:51Z",
       "metrics": {
         "stars": 2,
-        "forks": 0
+        "forks": 1
       }
     },
     "github:ray-o-0509/robot-secretary": {
@@ -4648,7 +4648,7 @@
       "url": "https://github.com/realcodebear/saltline-fable-5.2",
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
-        "stars": 639,
+        "stars": 640,
         "forks": 179
       }
     },
@@ -4712,7 +4712,7 @@
       "published_at": "2026-05-01T01:42:34Z",
       "metrics": {
         "stars": 2,
-        "forks": 0
+        "forks": 1
       }
     },
     "github:richardvinger/wft-kart-gp": {
@@ -5863,7 +5863,7 @@
       "url": "https://github.com/thefolahan/sombrero-galaxy",
       "published_at": "2026-09-27T01:02:16Z",
       "metrics": {
-        "stars": 0,
+        "stars": 1,
         "forks": 0
       }
     },
@@ -5926,7 +5926,7 @@
       "url": "https://github.com/theredstapler/orb-shooter",
       "published_at": "2026-03-07T07:18:12Z",
       "metrics": {
-        "stars": 6,
+        "stars": 5,
         "forks": 6
       }
     },
@@ -6610,7 +6610,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 918,
+        "stars": 920,
         "forks": 39
       }
     },
