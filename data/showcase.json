@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T07:31:53Z",
+  "updated_at": "2026-12-22T16:44:58Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,8 +490,8 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1107,
-        "forks": 170
+        "stars": 1106,
+        "forks": 171
       }
     },
     "github:allocsys/madmcp-orchestration-viz": {
@@ -1175,7 +1175,7 @@
       "published_at": "2026-09-22T17:36:26Z",
       "metrics": {
         "stars": 63,
-        "forks": 24
+        "forks": 25
       }
     },
     "github:bridge-mind/turbo-kart-rush": {
@@ -1183,7 +1183,7 @@
       "url": "https://github.com/bridge-mind/turbo-kart-rush",
       "published_at": "2026-09-01T21:18:35Z",
       "metrics": {
-        "stars": 48,
+        "stars": 49,
         "forks": 18
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18099,
-        "forks": 1482
+        "stars": 18100,
+        "forks": 1489
       }
     },
     "github:emollick/ai-portals": {
@@ -2452,7 +2452,7 @@
       "url": "https://github.com/hahaliu1029/fable5.2demo",
       "published_at": "2026-11-11T01:33:40Z",
       "metrics": {
-        "stars": 2,
+        "stars": 3,
         "forks": 1
       }
     },
@@ -2488,8 +2488,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3365,
-        "forks": 382
+        "stars": 3379,
+        "forks": 385
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2623,7 +2623,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 188,
+        "stars": 187,
         "forks": 24
       }
     },
@@ -2947,7 +2947,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 207,
+        "stars": 209,
         "forks": 45
       }
     },
@@ -3163,7 +3163,7 @@
       "url": "https://github.com/khanh020905/my-office",
       "published_at": "2026-10-28T12:30:47Z",
       "metrics": {
-        "stars": 325,
+        "stars": 326,
         "forks": 145
       }
     },
@@ -3622,7 +3622,7 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 137,
+        "stars": 138,
         "forks": 70
       }
     },
@@ -4108,7 +4108,7 @@
       "url": "https://github.com/niaonao/pelecanus",
       "published_at": "2026-09-11T06:35:52Z",
       "metrics": {
-        "stars": 74,
+        "stars": 76,
         "forks": 7
       }
     },
@@ -4288,8 +4288,8 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 653,
-        "forks": 103
+        "stars": 662,
+        "forks": 105
       }
     },
     "github:oplosy/space": {
@@ -4567,7 +4567,7 @@
       "url": "https://github.com/rai220/korovany",
       "published_at": "2026-06-10T05:57:45Z",
       "metrics": {
-        "stars": 9,
+        "stars": 10,
         "forks": 0
       }
     },
@@ -4612,7 +4612,7 @@
       "url": "https://github.com/raunakpatil/best-ai-tools",
       "published_at": "2026-10-17T18:56:51Z",
       "metrics": {
-        "stars": 2,
+        "stars": 3,
         "forks": 0
       }
     },
@@ -4640,7 +4640,7 @@
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
         "stars": 641,
-        "forks": 178
+        "forks": 179
       }
     },
     "github:realcodebear/threejs-fable-5.2-all-effort-koi-pond": {
@@ -5314,7 +5314,7 @@
       "url": "https://github.com/sorryhumans/roost",
       "published_at": "2026-06-11T22:53:43Z",
       "metrics": {
-        "stars": 7,
+        "stars": 8,
         "forks": 2
       }
     },
@@ -6601,7 +6601,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 921,
+        "stars": 922,
         "forks": 39
       }
     },
@@ -6682,8 +6682,8 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10870,
-        "forks": 658
+        "stars": 10874,
+        "forks": 657
       }
     },
     "github:zhushen12580/prs-please": {
