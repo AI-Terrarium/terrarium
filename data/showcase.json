@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:44:58Z",
+  "updated_at": "2026-12-22T21:56:17Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18100,
-        "forks": 1489
+        "stars": 18103,
+        "forks": 1491
       }
     },
     "github:emollick/ai-portals": {
@@ -2258,15 +2258,6 @@
         "forks": 0
       }
     },
-    "github:freaktopus/sadak": {
-      "platform": "github",
-      "url": "https://github.com/freaktopus/sadak",
-      "published_at": "2026-11-22T04:32:48Z",
-      "metrics": {
-        "stars": 1,
-        "forks": 1
-      }
-    },
     "github:freitasvarejo/five-sols-on-mars": {
       "platform": "github",
       "url": "https://github.com/freitasvarejo/five-sols-on-mars",
@@ -2488,8 +2479,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3379,
-        "forks": 385
+        "stars": 3380,
+        "forks": 386
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2948,7 +2939,7 @@
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
         "stars": 209,
-        "forks": 45
+        "forks": 46
       }
     },
     "github:jkobierczynski/hologram-interference-bench": {
@@ -3334,7 +3325,7 @@
       "url": "https://github.com/lauramionel/cayley-flight-simulator",
       "published_at": "2026-11-11T12:17:46Z",
       "metrics": {
-        "stars": 14,
+        "stars": 15,
         "forks": 9
       }
     },
@@ -3623,7 +3614,7 @@
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
         "stars": 138,
-        "forks": 70
+        "forks": 71
       }
     },
     "github:maxbol/house-visualizer": {
@@ -4288,7 +4279,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 662,
+        "stars": 665,
         "forks": 105
       }
     },
@@ -6601,7 +6592,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 922,
+        "stars": 923,
         "forks": 39
       }
     },
@@ -6683,7 +6674,7 @@
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
         "stars": 10874,
-        "forks": 657
+        "forks": 658
       }
     },
     "github:zhushen12580/prs-please": {
@@ -7043,6 +7034,10 @@
     },
     {
       "source": "github:falshaw/ai-command-center",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:freaktopus/sadak",
       "reason": "Not public or not found"
     },
     {
