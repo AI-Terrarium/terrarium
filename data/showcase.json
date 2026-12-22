@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T18:51:56Z",
+  "updated_at": "2026-12-22T07:31:53Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -365,7 +365,7 @@
       "published_at": "2026-11-27T09:15:27Z",
       "metrics": {
         "stars": 0,
-        "forks": 4
+        "forks": 5
       }
     },
     "github:aimarmndz/vibe-gambling": {
@@ -463,7 +463,7 @@
       "url": "https://github.com/alebrito124356/threejs-hero-collection",
       "published_at": "2026-08-08T08:06:36Z",
       "metrics": {
-        "stars": 4,
+        "stars": 5,
         "forks": 0
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18097,
-        "forks": 1477
+        "stars": 18099,
+        "forks": 1482
       }
     },
     "github:emollick/ai-portals": {
@@ -2074,17 +2074,8 @@
       "url": "https://github.com/fabriziosalmi/space23",
       "published_at": "2026-05-07T22:55:12Z",
       "metrics": {
-        "stars": 0,
+        "stars": 1,
         "forks": 1
-      }
-    },
-    "github:falshaw/ai-command-center": {
-      "platform": "github",
-      "url": "https://github.com/falshaw/ai-command-center",
-      "published_at": "2026-11-12T01:14:54Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
       }
     },
     "github:fancellu/motion3js": {
@@ -2371,7 +2362,7 @@
       "url": "https://github.com/glitchless-gg/glitchless",
       "published_at": "2026-10-21T05:41:06Z",
       "metrics": {
-        "stars": 60,
+        "stars": 61,
         "forks": 4
       }
     },
@@ -2497,8 +2488,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3353,
-        "forks": 381
+        "stars": 3365,
+        "forks": 382
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2632,7 +2623,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 187,
+        "stars": 188,
         "forks": 24
       }
     },
@@ -2956,7 +2947,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 208,
+        "stars": 207,
         "forks": 45
       }
     },
@@ -4117,7 +4108,7 @@
       "url": "https://github.com/niaonao/pelecanus",
       "published_at": "2026-09-11T06:35:52Z",
       "metrics": {
-        "stars": 72,
+        "stars": 74,
         "forks": 7
       }
     },
@@ -4297,8 +4288,8 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 645,
-        "forks": 101
+        "stars": 653,
+        "forks": 103
       }
     },
     "github:oplosy/space": {
@@ -4622,7 +4613,7 @@
       "published_at": "2026-10-17T18:56:51Z",
       "metrics": {
         "stars": 2,
-        "forks": 1
+        "forks": 0
       }
     },
     "github:ray-o-0509/robot-secretary": {
@@ -6610,7 +6601,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 920,
+        "stars": 921,
         "forks": 39
       }
     },
@@ -6691,7 +6682,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10869,
+        "stars": 10870,
         "forks": 658
       }
     },
@@ -7048,6 +7039,10 @@
     },
     {
       "source": "github:expertx221/aethereye",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:falshaw/ai-command-center",
       "reason": "Not public or not found"
     },
     {
