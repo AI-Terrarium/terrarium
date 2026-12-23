@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T07:03:49Z",
+  "updated_at": "2026-12-23T16:31:08Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -365,7 +365,7 @@
       "published_at": "2026-11-27T09:15:27Z",
       "metrics": {
         "stars": 0,
-        "forks": 5
+        "forks": 6
       }
     },
     "github:aimarmndz/vibe-gambling": {
@@ -491,7 +491,7 @@
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
         "stars": 1107,
-        "forks": 172
+        "forks": 171
       }
     },
     "github:allocsys/madmcp-orchestration-viz": {
@@ -1877,7 +1877,7 @@
       "published_at": "2026-11-10T19:21:18Z",
       "metrics": {
         "stars": 1,
-        "forks": 0
+        "forks": 1
       }
     },
     "github:edgegap/netcode-sample-threejs-thin-ice-tussle": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18105,
-        "forks": 1497
+        "stars": 18107,
+        "forks": 1499
       }
     },
     "github:emollick/ai-portals": {
@@ -1957,8 +1957,8 @@
       "url": "https://github.com/emollick/ai-portals",
       "published_at": "2026-11-09T18:59:43Z",
       "metrics": {
-        "stars": 218,
-        "forks": 58
+        "stars": 219,
+        "forks": 59
       }
     },
     "github:emollick/fable-refinery": {
@@ -2479,8 +2479,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3391,
-        "forks": 388
+        "stars": 3400,
+        "forks": 389
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -3154,8 +3154,8 @@
       "url": "https://github.com/khanh020905/my-office",
       "published_at": "2026-10-28T12:30:47Z",
       "metrics": {
-        "stars": 326,
-        "forks": 145
+        "stars": 328,
+        "forks": 144
       }
     },
     "github:khanmjk/fable51_hourglass": {
@@ -3613,7 +3613,7 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 138,
+        "stars": 139,
         "forks": 71
       }
     },
@@ -3731,7 +3731,7 @@
       "published_at": "2026-11-09T22:28:22Z",
       "metrics": {
         "stars": 150,
-        "forks": 33
+        "forks": 34
       }
     },
     "github:mihaibulic2/test-game-claude-4.8": {
@@ -3821,7 +3821,7 @@
       "published_at": "2026-11-22T22:26:47Z",
       "metrics": {
         "stars": 2,
-        "forks": 0
+        "forks": 1
       }
     },
     "github:mon724/saltline-fable-5.2": {
@@ -4099,7 +4099,7 @@
       "url": "https://github.com/niaonao/pelecanus",
       "published_at": "2026-09-11T06:35:52Z",
       "metrics": {
-        "stars": 76,
+        "stars": 78,
         "forks": 7
       }
     },
@@ -4279,8 +4279,8 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 672,
-        "forks": 105
+        "stars": 681,
+        "forks": 106
       }
     },
     "github:oplosy/space": {
@@ -4630,8 +4630,8 @@
       "url": "https://github.com/realcodebear/saltline-fable-5.2",
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
-        "stars": 642,
-        "forks": 180
+        "stars": 643,
+        "forks": 182
       }
     },
     "github:realcodebear/threejs-fable-5.2-all-effort-koi-pond": {
@@ -4667,7 +4667,7 @@
       "published_at": "2026-11-28T07:47:23Z",
       "metrics": {
         "stars": 4,
-        "forks": 6
+        "forks": 7
       }
     },
     "github:retrocodes12/ultracraft": {
@@ -5324,7 +5324,7 @@
       "published_at": "2026-11-23T11:42:46Z",
       "metrics": {
         "stars": 2,
-        "forks": 0
+        "forks": 1
       }
     },
     "github:sparshmishra09/drift-temple": {
@@ -5864,7 +5864,7 @@
       "published_at": "2026-11-11T12:24:30Z",
       "metrics": {
         "stars": 2,
-        "forks": 1
+        "forks": 2
       }
     },
     "github:theodhorex/metropolix": {
@@ -6673,7 +6673,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10884,
+        "stars": 10888,
         "forks": 660
       }
     },
