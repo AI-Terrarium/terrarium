@@ -24,14 +24,14 @@
 
 <p align="center"><a href="#showcase-links"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/showcase.webp"><img src="../../assets/showcase.gif" width="100%" alt="Terrarium · Em alta"></picture></a></p>
 
-<p align="center"><sub>Atualizado: 2026-12-23 16:31 UTC · Atualização programada a cada 8 horas</sub></p>
+<p align="center"><sub>Atualizado: 2026-12-23 21:57 UTC · Atualização programada a cada 8 horas</sub></p>
 
 <a name="showcase-links"></a>
 
 <table><tr>
-<td width="25%" valign="top"><b>01 · <a href="https://anipixels.itch.io/crisp-icons-free">magictools</a></b><br><sub><a href="https://github.com/ellisonleao/magictools">GitHub · Estrelas: 18.107 · Forks: 1.499</a></sub></td>
-<td width="25%" valign="top"><b>02 · <a href="https://dsh-market.com">dsh-web</a></b><br><sub><a href="https://github.com/zhu1090093659/dsh-web">GitHub · Estrelas: 10.888 · Forks: 660</a></sub></td>
-<td width="25%" valign="top"><b>03 · <a href="https://harleycoops.github.io/Math-To-Manim/">Math To Manim</a></b><br><sub><a href="https://github.com/harleycoops/math-to-manim">GitHub · Estrelas: 3.400 · Forks: 389</a></sub></td>
+<td width="25%" valign="top"><b>01 · <a href="https://anipixels.itch.io/crisp-icons-free">magictools</a></b><br><sub><a href="https://github.com/ellisonleao/magictools">GitHub · Estrelas: 18.105 · Forks: 1.500</a></sub></td>
+<td width="25%" valign="top"><b>02 · <a href="https://dsh-market.com">dsh-web</a></b><br><sub><a href="https://github.com/zhu1090093659/dsh-web">GitHub · Estrelas: 10.889 · Forks: 660</a></sub></td>
+<td width="25%" valign="top"><b>03 · <a href="https://harleycoops.github.io/Math-To-Manim/">Math To Manim</a></b><br><sub><a href="https://github.com/harleycoops/math-to-manim">GitHub · Estrelas: 3.402 · Forks: 389</a></sub></td>
 <td width="25%" valign="top"><b>04 · <a href="https://denova-ai.com/zh-CN">denova</a></b><br><sub><a href="https://github.com/alfredxw/denova">GitHub · Estrelas: 1.107 · Forks: 171</a></sub></td>
 </tr></table>
 

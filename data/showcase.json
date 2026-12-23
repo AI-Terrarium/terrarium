@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T16:31:08Z",
+  "updated_at": "2026-12-23T21:57:34Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18107,
-        "forks": 1499
+        "stars": 18105,
+        "forks": 1500
       }
     },
     "github:emollick/ai-portals": {
@@ -2479,7 +2479,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3400,
+        "stars": 3402,
         "forks": 389
       }
     },
@@ -2938,7 +2938,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 210,
+        "stars": 211,
         "forks": 46
       }
     },
@@ -4279,7 +4279,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 681,
+        "stars": 683,
         "forks": 106
       }
     },
@@ -4648,7 +4648,7 @@
       "url": "https://github.com/red-reddington/web-demos",
       "published_at": "2026-05-05T05:11:09Z",
       "metrics": {
-        "stars": 9,
+        "stars": 10,
         "forks": 3
       }
     },
@@ -6673,7 +6673,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10888,
+        "stars": 10889,
         "forks": 660
       }
     },
