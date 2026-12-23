@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T21:56:17Z",
+  "updated_at": "2026-12-23T07:03:49Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -41,7 +41,7 @@
       "published_at": "2026-11-04T14:24:44Z",
       "metrics": {
         "stars": 81,
-        "forks": 14
+        "forks": 15
       }
     },
     "github:0xcodez/sunshower": {
@@ -50,7 +50,7 @@
       "published_at": "2026-11-03T16:46:31Z",
       "metrics": {
         "stars": 32,
-        "forks": 6
+        "forks": 7
       }
     },
     "github:0xtigerclaw/beat-this-moment": {
@@ -301,7 +301,7 @@
       "url": "https://github.com/aditazzz/suno-youtube-aditazzz-music",
       "published_at": "2026-10-26T23:30:26Z",
       "metrics": {
-        "stars": 18,
+        "stars": 19,
         "forks": 1
       }
     },
@@ -490,8 +490,8 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1106,
-        "forks": 171
+        "stars": 1107,
+        "forks": 172
       }
     },
     "github:allocsys/madmcp-orchestration-viz": {
@@ -985,8 +985,8 @@
       "url": "https://github.com/basemazab/tuktuk",
       "published_at": "2026-11-12T04:55:33Z",
       "metrics": {
-        "stars": 0,
-        "forks": 1
+        "stars": 1,
+        "forks": 2
       }
     },
     "github:bbuf/sglang-rings": {
@@ -1795,8 +1795,8 @@
       "url": "https://github.com/dndnoob/emberdeep",
       "published_at": "2026-11-12T02:18:59Z",
       "metrics": {
-        "stars": 0,
-        "forks": 1
+        "stars": 1,
+        "forks": 2
       }
     },
     "github:dnouri/dinecraft": {
@@ -1876,7 +1876,7 @@
       "url": "https://github.com/eddizege/nightshift",
       "published_at": "2026-11-10T19:21:18Z",
       "metrics": {
-        "stars": 0,
+        "stars": 1,
         "forks": 0
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18103,
-        "forks": 1491
+        "stars": 18105,
+        "forks": 1497
       }
     },
     "github:emollick/ai-portals": {
@@ -2029,8 +2029,8 @@
       "url": "https://github.com/ethanplusai/zombies",
       "published_at": "2026-11-11T20:06:45Z",
       "metrics": {
-        "stars": 21,
-        "forks": 7
+        "stars": 22,
+        "forks": 8
       }
     },
     "github:eval-forge/claude-battle": {
@@ -2065,8 +2065,8 @@
       "url": "https://github.com/fablestar/bayhaven",
       "published_at": "2026-11-11T17:20:10Z",
       "metrics": {
-        "stars": 3,
-        "forks": 1
+        "stars": 4,
+        "forks": 2
       }
     },
     "github:fabriziosalmi/space23": {
@@ -2110,8 +2110,8 @@
       "url": "https://github.com/fedifianto/shuttlestrike",
       "published_at": "2026-11-11T09:07:34Z",
       "metrics": {
-        "stars": 1,
-        "forks": 1
+        "stars": 2,
+        "forks": 2
       }
     },
     "github:feeblefruits/sketch-chess": {
@@ -2317,8 +2317,8 @@
       "url": "https://github.com/gavinlorio/fable-5.2-random-game",
       "published_at": "2026-11-10T17:16:24Z",
       "metrics": {
-        "stars": 2,
-        "forks": 2
+        "stars": 3,
+        "forks": 3
       }
     },
     "github:ghaisansyams/orb": {
@@ -2353,8 +2353,8 @@
       "url": "https://github.com/glitchless-gg/glitchless",
       "published_at": "2026-10-21T05:41:06Z",
       "metrics": {
-        "stars": 61,
-        "forks": 4
+        "stars": 65,
+        "forks": 5
       }
     },
     "github:gloriashang/gloriashang.github.io": {
@@ -2443,8 +2443,8 @@
       "url": "https://github.com/hahaliu1029/fable5.2demo",
       "published_at": "2026-11-11T01:33:40Z",
       "metrics": {
-        "stars": 3,
-        "forks": 1
+        "stars": 4,
+        "forks": 2
       }
     },
     "github:hahaliu1029/house-3d": {
@@ -2479,8 +2479,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3380,
-        "forks": 386
+        "stars": 3391,
+        "forks": 388
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2614,7 +2614,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 187,
+        "stars": 188,
         "forks": 24
       }
     },
@@ -2749,8 +2749,8 @@
       "url": "https://github.com/jakozaur/sf_bay_area_transit_fable_5_2_game",
       "published_at": "2026-11-10T16:00:16Z",
       "metrics": {
-        "stars": 0,
-        "forks": 0
+        "stars": 1,
+        "forks": 1
       }
     },
     "github:jarlh19/flores-amarillas": {
@@ -2938,7 +2938,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 209,
+        "stars": 210,
         "forks": 46
       }
     },
@@ -3730,7 +3730,7 @@
       "url": "https://github.com/miaai-lab/claude-fable-5.2-html-files",
       "published_at": "2026-11-09T22:28:22Z",
       "metrics": {
-        "stars": 149,
+        "stars": 150,
         "forks": 33
       }
     },
@@ -3820,7 +3820,7 @@
       "url": "https://github.com/modelbehavioryt/claude-vs-chatgpt-ai-games",
       "published_at": "2026-11-22T22:26:47Z",
       "metrics": {
-        "stars": 1,
+        "stars": 2,
         "forks": 0
       }
     },
@@ -4279,7 +4279,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 665,
+        "stars": 672,
         "forks": 105
       }
     },
@@ -4369,7 +4369,7 @@
       "url": "https://github.com/petyok/blameless",
       "published_at": "2026-11-10T03:15:28Z",
       "metrics": {
-        "stars": 3,
+        "stars": 4,
         "forks": 1
       }
     },
@@ -4630,8 +4630,8 @@
       "url": "https://github.com/realcodebear/saltline-fable-5.2",
       "published_at": "2026-11-10T15:04:30Z",
       "metrics": {
-        "stars": 641,
-        "forks": 179
+        "stars": 642,
+        "forks": 180
       }
     },
     "github:realcodebear/threejs-fable-5.2-all-effort-koi-pond": {
@@ -5107,8 +5107,8 @@
       "url": "https://github.com/sharpwizard/ironvale",
       "published_at": "2026-11-11T19:07:02Z",
       "metrics": {
-        "stars": 8,
-        "forks": 5
+        "stars": 9,
+        "forks": 6
       }
     },
     "github:shaunprice/soccer-3d": {
@@ -5116,8 +5116,8 @@
       "url": "https://github.com/shaunprice/soccer-3d",
       "published_at": "2026-11-10T10:56:46Z",
       "metrics": {
-        "stars": 4,
-        "forks": 0
+        "stars": 5,
+        "forks": 1
       }
     },
     "github:shayaniqbal2008-svg/token-skyline": {
@@ -5323,7 +5323,7 @@
       "url": "https://github.com/souranyp-stack/solar-drift",
       "published_at": "2026-11-23T11:42:46Z",
       "metrics": {
-        "stars": 1,
+        "stars": 2,
         "forks": 0
       }
     },
@@ -5863,7 +5863,7 @@
       "url": "https://github.com/themizeguy/fable-5.2-potatobench",
       "published_at": "2026-11-11T12:24:30Z",
       "metrics": {
-        "stars": 1,
+        "stars": 2,
         "forks": 1
       }
     },
@@ -6241,8 +6241,8 @@
       "url": "https://github.com/webking021/dustfall",
       "published_at": "2026-11-10T08:53:22Z",
       "metrics": {
-        "stars": 6,
-        "forks": 7
+        "stars": 7,
+        "forks": 8
       }
     },
     "github:weskao/skyline-rush": {
@@ -6304,8 +6304,8 @@
       "url": "https://github.com/wongh26/claude_fps",
       "published_at": "2026-11-13T15:16:32Z",
       "metrics": {
-        "stars": 0,
-        "forks": 0
+        "stars": 1,
+        "forks": 1
       }
     },
     "github:wonjyou/morphing-particle-swarm": {
@@ -6331,8 +6331,8 @@
       "url": "https://github.com/wquguru/fable52-fps-repro",
       "published_at": "2026-11-11T04:58:58Z",
       "metrics": {
-        "stars": 141,
-        "forks": 26
+        "stars": 142,
+        "forks": 27
       }
     },
     "github:wuwochen/racing-game": {
@@ -6673,8 +6673,8 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10874,
-        "forks": 658
+        "stars": 10884,
+        "forks": 660
       }
     },
     "github:zhushen12580/prs-please": {
