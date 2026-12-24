@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T16:32:34Z",
+  "updated_at": "2026-12-24T21:58:41Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -1489,7 +1489,7 @@
       "url": "https://github.com/cptnope/survival-game",
       "published_at": "2025-05-09T04:55:42Z",
       "metrics": {
-        "stars": 2,
+        "stars": 3,
         "forks": 1
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18110,
-        "forks": 1506
+        "stars": 18115,
+        "forks": 1507
       }
     },
     "github:emollick/ai-portals": {
@@ -2479,7 +2479,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3409,
+        "stars": 3411,
         "forks": 391
       }
     },
@@ -2614,7 +2614,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 196,
+        "stars": 197,
         "forks": 24
       }
     },
@@ -2939,7 +2939,7 @@
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
         "stars": 212,
-        "forks": 46
+        "forks": 47
       }
     },
     "github:jkobierczynski/hologram-interference-bench": {
@@ -3271,7 +3271,7 @@
       "url": "https://github.com/kuehn-lars/couchcourt",
       "published_at": "2026-09-19T16:25:28Z",
       "metrics": {
-        "stars": 7,
+        "stars": 8,
         "forks": 1
       }
     },
