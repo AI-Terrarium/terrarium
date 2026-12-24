@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T21:57:34Z",
+  "updated_at": "2026-12-24T07:18:34Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1107,
+        "stars": 1108,
         "forks": 171
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18105,
-        "forks": 1500
+        "stars": 18108,
+        "forks": 1503
       }
     },
     "github:emollick/ai-portals": {
@@ -2479,8 +2479,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3402,
-        "forks": 389
+        "stars": 3406,
+        "forks": 390
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2614,7 +2614,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 188,
+        "stars": 189,
         "forks": 24
       }
     },
@@ -2938,7 +2938,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 211,
+        "stars": 212,
         "forks": 46
       }
     },
@@ -3253,7 +3253,7 @@
       "url": "https://github.com/krasimirkralev/harvest-hollow",
       "published_at": "2026-10-05T07:21:09Z",
       "metrics": {
-        "stars": 23,
+        "stars": 25,
         "forks": 11
       }
     },
@@ -3613,7 +3613,7 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 139,
+        "stars": 140,
         "forks": 71
       }
     },
@@ -3910,7 +3910,7 @@
       "url": "https://github.com/muhammadalims/glassbook",
       "published_at": "2026-10-29T18:34:07Z",
       "metrics": {
-        "stars": 2,
+        "stars": 3,
         "forks": 0
       }
     },
@@ -4099,7 +4099,7 @@
       "url": "https://github.com/niaonao/pelecanus",
       "published_at": "2026-09-11T06:35:52Z",
       "metrics": {
-        "stars": 78,
+        "stars": 79,
         "forks": 7
       }
     },
@@ -4370,7 +4370,7 @@
       "published_at": "2026-11-10T03:15:28Z",
       "metrics": {
         "stars": 4,
-        "forks": 1
+        "forks": 2
       }
     },
     "github:petyok/life3d": {
@@ -6592,7 +6592,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 923,
+        "stars": 924,
         "forks": 39
       }
     },
@@ -6637,7 +6637,7 @@
       "url": "https://github.com/zeeshan020dev/interactive-3d-particle-system",
       "published_at": "2025-12-25T13:47:49Z",
       "metrics": {
-        "stars": 23,
+        "stars": 24,
         "forks": 5
       }
     },
@@ -6647,7 +6647,7 @@
       "published_at": "2026-10-22T11:31:18Z",
       "metrics": {
         "stars": 7,
-        "forks": 1
+        "forks": 2
       }
     },
     "github:zhangyu-gif/particle-planet": {
@@ -6673,7 +6673,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10889,
+        "stars": 10891,
         "forks": 660
       }
     },
