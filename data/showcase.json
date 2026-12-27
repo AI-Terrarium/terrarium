@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T20:47:37Z",
+  "updated_at": "2026-12-27T07:02:19Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1110,
+        "stars": 1111,
         "forks": 170
       }
     },
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18130,
-        "forks": 1514
+        "stars": 18133,
+        "forks": 1517
       }
     },
     "github:emollick/ai-portals": {
@@ -1957,7 +1957,7 @@
       "url": "https://github.com/emollick/ai-portals",
       "published_at": "2026-11-09T18:59:43Z",
       "metrics": {
-        "stars": 219,
+        "stars": 218,
         "forks": 59
       }
     },
@@ -2479,7 +2479,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3433,
+        "stars": 3442,
         "forks": 392
       }
     },
@@ -3064,7 +3064,7 @@
       "url": "https://github.com/kanaworksai-hue/book-page-flip-generator",
       "published_at": "2026-07-06T03:18:16Z",
       "metrics": {
-        "stars": 1,
+        "stars": 2,
         "forks": 0
       }
     },
@@ -3604,8 +3604,8 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 152,
-        "forks": 75
+        "stars": 154,
+        "forks": 76
       }
     },
     "github:maxbol/house-visualizer": {
@@ -6655,7 +6655,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10900,
+        "stars": 10901,
         "forks": 658
       }
     },
