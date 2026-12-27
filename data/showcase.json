@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:02:19Z",
+  "updated_at": "2026-12-27T16:03:31Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -22,7 +22,7 @@
       "url": "https://github.com/0marm0/apartmentscout",
       "published_at": "2026-10-14T04:35:27Z",
       "metrics": {
-        "stars": 3,
+        "stars": 4,
         "forks": 0
       }
     },
@@ -40,7 +40,7 @@
       "url": "https://github.com/0xcodez/leviathan",
       "published_at": "2026-11-04T14:24:44Z",
       "metrics": {
-        "stars": 81,
+        "stars": 82,
         "forks": 15
       }
     },
@@ -140,7 +140,7 @@
       "published_at": "2025-12-14T11:44:24Z",
       "metrics": {
         "stars": 0,
-        "forks": 2
+        "forks": 1
       }
     },
     "github:8533502-dev/image-particle-fx": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18133,
-        "forks": 1517
+        "stars": 18137,
+        "forks": 1522
       }
     },
     "github:emollick/ai-portals": {
@@ -2344,7 +2344,7 @@
       "url": "https://github.com/github30/fable52-gta6",
       "published_at": "2026-11-10T11:29:02Z",
       "metrics": {
-        "stars": 1,
+        "stars": 2,
         "forks": 1
       }
     },
@@ -2479,8 +2479,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3442,
-        "forks": 392
+        "stars": 3457,
+        "forks": 393
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2614,7 +2614,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 204,
+        "stars": 205,
         "forks": 24
       }
     },
@@ -2938,7 +2938,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 213,
+        "stars": 214,
         "forks": 48
       }
     },
@@ -3245,7 +3245,7 @@
       "published_at": "2026-10-05T07:21:09Z",
       "metrics": {
         "stars": 26,
-        "forks": 11
+        "forks": 10
       }
     },
     "github:krowawui/3d-rubik-s-cube-game": {
@@ -4270,7 +4270,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 689,
+        "stars": 691,
         "forks": 107
       }
     },
@@ -5296,7 +5296,7 @@
       "url": "https://github.com/sorryhumans/roost",
       "published_at": "2026-06-11T22:53:43Z",
       "metrics": {
-        "stars": 8,
+        "stars": 7,
         "forks": 2
       }
     },
@@ -6152,7 +6152,7 @@
       "published_at": "2026-10-18T18:15:48Z",
       "metrics": {
         "stars": 16,
-        "forks": 0
+        "forks": 1
       }
     },
     "github:vumdayen/vumdayen-bot-team": {
@@ -6234,15 +6234,6 @@
       "metrics": {
         "stars": 7,
         "forks": 9
-      }
-    },
-    "github:weskao/skyline-rush": {
-      "platform": "github",
-      "url": "https://github.com/weskao/skyline-rush",
-      "published_at": "2026-10-18T03:20:36Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
       }
     },
     "github:wil-pe/c204-dossier-scientifique": {
@@ -6655,8 +6646,8 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10901,
-        "forks": 658
+        "stars": 10906,
+        "forks": 659
       }
     },
     "github:zhushen12580/prs-please": {
@@ -7152,6 +7143,10 @@
     },
     {
       "source": "github:vignesh2027/terranova",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:weskao/skyline-rush",
       "reason": "Not public or not found"
     },
     {
