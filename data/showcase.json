@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T07:59:07Z",
+  "updated_at": "2026-12-28T19:59:53Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -554,7 +554,7 @@
       "published_at": "2026-10-19T20:30:56Z",
       "metrics": {
         "stars": 8,
-        "forks": 3
+        "forks": 4
       }
     },
     "github:anantojha/bowman-2-clone": {
@@ -1948,8 +1948,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18142,
-        "forks": 1525
+        "stars": 18145,
+        "forks": 1529
       }
     },
     "github:emollick/ai-portals": {
@@ -1957,7 +1957,7 @@
       "url": "https://github.com/emollick/ai-portals",
       "published_at": "2026-11-09T18:59:43Z",
       "metrics": {
-        "stars": 218,
+        "stars": 219,
         "forks": 59
       }
     },
@@ -2479,8 +2479,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3480,
-        "forks": 397
+        "stars": 3488,
+        "forks": 398
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2938,7 +2938,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 214,
+        "stars": 215,
         "forks": 48
       }
     },
@@ -4270,8 +4270,8 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 692,
-        "forks": 107
+        "stars": 696,
+        "forks": 108
       }
     },
     "github:oplosy/space": {
@@ -6565,7 +6565,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 929,
+        "stars": 931,
         "forks": 40
       }
     },
@@ -6646,7 +6646,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10913,
+        "stars": 10917,
         "forks": 659
       }
     },
