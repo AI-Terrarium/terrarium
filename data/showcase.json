@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T07:50:44Z",
+  "updated_at": "2026-12-30T20:24:58Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -365,7 +365,7 @@
       "published_at": "2026-11-27T09:15:27Z",
       "metrics": {
         "stars": 0,
-        "forks": 6
+        "forks": 5
       }
     },
     "github:aimarmndz/vibe-gambling": {
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1113,
+        "stars": 1114,
         "forks": 172
       }
     },
@@ -1138,7 +1138,7 @@
       "url": "https://github.com/bridge-mind/apex-formula",
       "published_at": "2026-09-02T17:33:33Z",
       "metrics": {
-        "stars": 16,
+        "stars": 15,
         "forks": 16
       }
     },
@@ -1939,8 +1939,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18157,
-        "forks": 1545
+        "stars": 18159,
+        "forks": 1549
       }
     },
     "github:emollick/ai-portals": {
@@ -2336,7 +2336,7 @@
       "published_at": "2026-11-10T11:29:02Z",
       "metrics": {
         "stars": 5,
-        "forks": 2
+        "forks": 3
       }
     },
     "github:glitchless-gg/glitchless": {
@@ -2470,8 +2470,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3508,
-        "forks": 402
+        "stars": 3514,
+        "forks": 403
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2605,7 +2605,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 207,
+        "stars": 208,
         "forks": 24
       }
     },
@@ -3464,15 +3464,6 @@
         "forks": 1
       }
     },
-    "github:lukasbialozor/warszawa-na-sieci-demo": {
-      "platform": "github",
-      "url": "https://github.com/lukasbialozor/warszawa-na-sieci-demo",
-      "published_at": "2026-10-06T12:20:34Z",
-      "metrics": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
     "github:luojw5566/cloud-kitchen": {
       "platform": "github",
       "url": "https://github.com/luojw5566/cloud-kitchen",
@@ -4261,8 +4252,8 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 703,
-        "forks": 109
+        "stars": 705,
+        "forks": 111
       }
     },
     "github:oplosy/space": {
@@ -6317,15 +6308,6 @@
         "forks": 0
       }
     },
-    "github:wwwillems/threejs-shooter": {
-      "platform": "github",
-      "url": "https://github.com/wwwillems/threejs-shooter",
-      "published_at": "2025-03-14T13:00:09Z",
-      "metrics": {
-        "stars": 2,
-        "forks": 0
-      }
-    },
     "github:xiangrose/body-journey": {
       "platform": "github",
       "url": "https://github.com/xiangrose/body-journey",
@@ -6637,8 +6619,8 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10930,
-        "forks": 659
+        "stars": 10938,
+        "forks": 658
       }
     },
     "github:zhushen12580/prs-please": {
@@ -7105,6 +7087,10 @@
       "reason": "Not public or not found"
     },
     {
+      "source": "github:lukasbialozor/warszawa-na-sieci-demo",
+      "reason": "Not public or not found"
+    },
+    {
       "source": "github:lyai-labs/lyai-motorvisuales-site",
       "reason": "Not public or not found"
     },
@@ -7142,6 +7128,10 @@
     },
     {
       "source": "github:weskao/skyline-rush",
+      "reason": "Not public or not found"
+    },
+    {
+      "source": "github:wwwillems/threejs-shooter",
       "reason": "Not public or not found"
     },
     {
