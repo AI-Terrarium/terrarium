@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T07:53:07Z",
+  "updated_at": "2026-12-31T17:08:41Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,8 +490,8 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1114,
-        "forks": 172
+        "stars": 1116,
+        "forks": 171
       }
     },
     "github:allocsys/madmcp-orchestration-viz": {
@@ -851,7 +851,7 @@
       "published_at": "2026-09-18T22:04:49Z",
       "metrics": {
         "stars": 22,
-        "forks": 11
+        "forks": 12
       }
     },
     "github:atoomnetmarc/3d-sorting-algorithm-visualizer": {
@@ -1183,7 +1183,7 @@
       "url": "https://github.com/bridge-mind/voxelcraft",
       "published_at": "2026-09-01T20:40:46Z",
       "metrics": {
-        "stars": 19,
+        "stars": 20,
         "forks": 16
       }
     },
@@ -1939,8 +1939,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18163,
-        "forks": 1552
+        "stars": 18170,
+        "forks": 1557
       }
     },
     "github:emollick/ai-portals": {
@@ -2470,7 +2470,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3516,
+        "stars": 3518,
         "forks": 403
       }
     },
@@ -2605,7 +2605,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 208,
+        "stars": 210,
         "forks": 24
       }
     },
@@ -2929,7 +2929,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 217,
+        "stars": 216,
         "forks": 48
       }
     },
@@ -3127,7 +3127,7 @@
       "url": "https://github.com/khalidabdi1/factory",
       "published_at": "2026-10-04T19:41:49Z",
       "metrics": {
-        "stars": 171,
+        "stars": 172,
         "forks": 28
       }
     },
@@ -3587,7 +3587,7 @@
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
         "stars": 156,
-        "forks": 78
+        "forks": 77
       }
     },
     "github:maxbol/house-visualizer": {
@@ -4252,8 +4252,8 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 708,
-        "forks": 111
+        "stars": 710,
+        "forks": 112
       }
     },
     "github:oplosy/space": {
@@ -5314,7 +5314,7 @@
       "url": "https://github.com/squall01337/abyssal-ocean",
       "published_at": "2026-08-18T09:59:12Z",
       "metrics": {
-        "stars": 63,
+        "stars": 64,
         "forks": 10
       }
     },
@@ -6593,7 +6593,7 @@
       "published_at": "2026-10-22T11:31:18Z",
       "metrics": {
         "stars": 7,
-        "forks": 2
+        "forks": 3
       }
     },
     "github:zhangyu-gif/particle-planet": {
@@ -6619,7 +6619,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10939,
+        "stars": 10940,
         "forks": 658
       }
     },
