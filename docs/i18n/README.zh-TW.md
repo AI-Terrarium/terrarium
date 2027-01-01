@@ -24,15 +24,15 @@
 
 <p align="center"><a href="#showcase-links"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/showcase.webp"><img src="../../assets/showcase.gif" width="100%" alt="Terrarium · 熱門"></picture></a></p>
 
-<p align="center"><sub>熱門資料同步：2027-01-01 08:04 UTC · 預計每 8 小時更新</sub></p>
+<p align="center"><sub>熱門資料同步：2027-01-01 17:18 UTC · 預計每 8 小時更新</sub></p>
 
 <a name="showcase-links"></a>
 
 <table><tr>
-<td width="25%" valign="top"><b>01 · <a href="https://anipixels.itch.io/crisp-icons-free">magictools</a></b><br><sub><a href="https://github.com/ellisonleao/magictools">GitHub · 18,174 Star · 1,560 Fork</a></sub></td>
-<td width="25%" valign="top"><b>02 · <a href="https://dsh-market.com">dsh-web</a></b><br><sub><a href="https://github.com/zhu1090093659/dsh-web">GitHub · 10,944 Star · 659 Fork</a></sub></td>
-<td width="25%" valign="top"><b>03 · <a href="https://harleycoops.github.io/Math-To-Manim/">Math To Manim</a></b><br><sub><a href="https://github.com/harleycoops/math-to-manim">GitHub · 3,522 Star · 403 Fork</a></sub></td>
-<td width="25%" valign="top"><b>04 · <a href="https://denova-ai.com/zh-CN">denova</a></b><br><sub><a href="https://github.com/alfredxw/denova">GitHub · 1,118 Star · 172 Fork</a></sub></td>
+<td width="25%" valign="top"><b>01 · <a href="https://anipixels.itch.io/crisp-icons-free">magictools</a></b><br><sub><a href="https://github.com/ellisonleao/magictools">GitHub · 18,177 Star · 1,562 Fork</a></sub></td>
+<td width="25%" valign="top"><b>02 · <a href="https://dsh-market.com">dsh-web</a></b><br><sub><a href="https://github.com/zhu1090093659/dsh-web">GitHub · 10,947 Star · 659 Fork</a></sub></td>
+<td width="25%" valign="top"><b>03 · <a href="https://harleycoops.github.io/Math-To-Manim/">Math To Manim</a></b><br><sub><a href="https://github.com/harleycoops/math-to-manim">GitHub · 3,524 Star · 403 Fork</a></sub></td>
+<td width="25%" valign="top"><b>04 · <a href="https://denova-ai.com/zh-CN">denova</a></b><br><sub><a href="https://github.com/alfredxw/denova">GitHub · 1,119 Star · 172 Fork</a></sub></td>
 </tr></table>
 
 <details><summary>榜單來源與排序</summary>

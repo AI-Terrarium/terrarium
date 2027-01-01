@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T08:04:20Z",
+  "updated_at": "2027-01-01T17:18:43Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -365,7 +365,7 @@
       "published_at": "2026-11-27T09:15:27Z",
       "metrics": {
         "stars": 0,
-        "forks": 6
+        "forks": 7
       }
     },
     "github:aimarmndz/vibe-gambling": {
@@ -490,7 +490,7 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1118,
+        "stars": 1119,
         "forks": 172
       }
     },
@@ -553,7 +553,7 @@
       "url": "https://github.com/amoreo140/cinderbelt",
       "published_at": "2026-10-19T20:30:56Z",
       "metrics": {
-        "stars": 8,
+        "stars": 9,
         "forks": 4
       }
     },
@@ -589,7 +589,7 @@
       "url": "https://github.com/andyhuo520/grandma-gta",
       "published_at": "2026-10-09T03:27:00Z",
       "metrics": {
-        "stars": 27,
+        "stars": 28,
         "forks": 14
       }
     },
@@ -1129,7 +1129,7 @@
       "url": "https://github.com/bridge-mind/apex-formula",
       "published_at": "2026-09-02T17:33:33Z",
       "metrics": {
-        "stars": 15,
+        "stars": 16,
         "forks": 16
       }
     },
@@ -1156,7 +1156,7 @@
       "url": "https://github.com/bridge-mind/turbo-kart-rally",
       "published_at": "2026-09-22T17:36:26Z",
       "metrics": {
-        "stars": 63,
+        "stars": 64,
         "forks": 26
       }
     },
@@ -1165,7 +1165,7 @@
       "url": "https://github.com/bridge-mind/turbo-kart-rush",
       "published_at": "2026-09-01T21:18:35Z",
       "metrics": {
-        "stars": 49,
+        "stars": 50,
         "forks": 18
       }
     },
@@ -1174,7 +1174,7 @@
       "url": "https://github.com/bridge-mind/voxelcraft",
       "published_at": "2026-09-01T20:40:46Z",
       "metrics": {
-        "stars": 20,
+        "stars": 21,
         "forks": 16
       }
     },
@@ -1453,7 +1453,7 @@
       "url": "https://github.com/corosolto/client",
       "published_at": "2026-07-17T16:15:28Z",
       "metrics": {
-        "stars": 265,
+        "stars": 266,
         "forks": 42
       }
     },
@@ -1930,8 +1930,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18174,
-        "forks": 1560
+        "stars": 18177,
+        "forks": 1562
       }
     },
     "github:emollick/ai-portals": {
@@ -2461,7 +2461,7 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3522,
+        "stars": 3524,
         "forks": 403
       }
     },
@@ -2596,7 +2596,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 211,
+        "stars": 212,
         "forks": 24
       }
     },
@@ -2920,7 +2920,7 @@
       "url": "https://github.com/jjcm/petalwake",
       "published_at": "2026-11-10T05:54:32Z",
       "metrics": {
-        "stars": 216,
+        "stars": 217,
         "forks": 48
       }
     },
@@ -3118,7 +3118,7 @@
       "url": "https://github.com/khalidabdi1/factory",
       "published_at": "2026-10-04T19:41:49Z",
       "metrics": {
-        "stars": 172,
+        "stars": 173,
         "forks": 28
       }
     },
@@ -3577,7 +3577,7 @@
       "url": "https://github.com/masterofvfx2070/xray-mirror",
       "published_at": "2026-11-10T18:34:31Z",
       "metrics": {
-        "stars": 158,
+        "stars": 159,
         "forks": 78
       }
     },
@@ -4063,7 +4063,7 @@
       "url": "https://github.com/niaonao/pelecanus",
       "published_at": "2026-09-11T06:35:52Z",
       "metrics": {
-        "stars": 83,
+        "stars": 84,
         "forks": 7
       }
     },
@@ -4243,8 +4243,8 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 710,
-        "forks": 112
+        "stars": 711,
+        "forks": 113
       }
     },
     "github:oplosy/space": {
@@ -5071,7 +5071,7 @@
       "url": "https://github.com/sharpwizard/ironvale",
       "published_at": "2026-11-11T19:07:02Z",
       "metrics": {
-        "stars": 9,
+        "stars": 10,
         "forks": 6
       }
     },
@@ -5350,7 +5350,7 @@
       "url": "https://github.com/starknightt/tiny-planet",
       "published_at": "2026-11-10T13:48:18Z",
       "metrics": {
-        "stars": 7,
+        "stars": 8,
         "forks": 9
       }
     },
@@ -5647,7 +5647,7 @@
       "url": "https://github.com/tanuu5/nova-lancer",
       "published_at": "2026-09-23T18:07:18Z",
       "metrics": {
-        "stars": 12,
+        "stars": 13,
         "forks": 9
       }
     },
@@ -6043,7 +6043,7 @@
       "url": "https://github.com/usama-shiranai90/claude-of-iron",
       "published_at": "2026-07-30T11:30:56Z",
       "metrics": {
-        "stars": 3,
+        "stars": 4,
         "forks": 0
       }
     },
@@ -6367,7 +6367,7 @@
       "url": "https://github.com/xxcool/smart-warehouse",
       "published_at": "2026-09-22T09:59:37Z",
       "metrics": {
-        "stars": 62,
+        "stars": 63,
         "forks": 28
       }
     },
@@ -6529,7 +6529,7 @@
       "url": "https://github.com/yusen-dev/living-ascii",
       "published_at": "2026-11-04T02:25:38Z",
       "metrics": {
-        "stars": 935,
+        "stars": 936,
         "forks": 41
       }
     },
@@ -6610,7 +6610,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10944,
+        "stars": 10947,
         "forks": 659
       }
     },
