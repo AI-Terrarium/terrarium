@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T07:43:01Z",
+  "updated_at": "2027-01-02T16:09:26Z",
   "method": "public-support-v1",
   "sources": {
     "bilibili:BV1yJW168ENZ": {
@@ -490,8 +490,8 @@
       "url": "https://github.com/alfredxw/denova",
       "published_at": "2026-05-19T09:56:12Z",
       "metrics": {
-        "stars": 1119,
-        "forks": 173
+        "stars": 1120,
+        "forks": 174
       }
     },
     "github:allocsys/madmcp-orchestration-viz": {
@@ -1930,8 +1930,8 @@
       "url": "https://github.com/ellisonleao/magictools",
       "published_at": "2014-07-17T21:27:07Z",
       "metrics": {
-        "stars": 18184,
-        "forks": 1567
+        "stars": 18188,
+        "forks": 1570
       }
     },
     "github:emollick/ai-portals": {
@@ -2110,7 +2110,7 @@
       "url": "https://github.com/felixgollnhuber/t3-office",
       "published_at": "2026-10-13T02:35:40Z",
       "metrics": {
-        "stars": 7,
+        "stars": 8,
         "forks": 4
       }
     },
@@ -2327,7 +2327,7 @@
       "published_at": "2026-11-10T11:29:02Z",
       "metrics": {
         "stars": 9,
-        "forks": 4
+        "forks": 5
       }
     },
     "github:glitchless-gg/glitchless": {
@@ -2461,8 +2461,8 @@
       "url": "https://github.com/harleycoops/math-to-manim",
       "published_at": "2025-01-20T11:04:50Z",
       "metrics": {
-        "stars": 3526,
-        "forks": 404
+        "stars": 3540,
+        "forks": 407
       }
     },
     "github:harshitkhandelwal208/3d-engine-visualiser": {
@@ -2596,7 +2596,7 @@
       "url": "https://github.com/hyhy111/game-assets-maker",
       "published_at": "2026-09-26T06:57:04Z",
       "metrics": {
-        "stars": 213,
+        "stars": 214,
         "forks": 24
       }
     },
@@ -2839,7 +2839,7 @@
       "url": "https://github.com/jeevannar16-web/nepal-3d-portfolio",
       "published_at": "2026-08-01T03:07:45Z",
       "metrics": {
-        "stars": 3,
+        "stars": 4,
         "forks": 0
       }
     },
@@ -4243,7 +4243,7 @@
       "url": "https://github.com/op7418/guizang-game-skill",
       "published_at": "2026-11-11T16:28:54Z",
       "metrics": {
-        "stars": 713,
+        "stars": 714,
         "forks": 113
       }
     },
@@ -6367,7 +6367,7 @@
       "url": "https://github.com/xxcool/smart-warehouse",
       "published_at": "2026-09-22T09:59:37Z",
       "metrics": {
-        "stars": 63,
+        "stars": 64,
         "forks": 28
       }
     },
@@ -6610,7 +6610,7 @@
       "url": "https://github.com/zhu1090093659/dsh-web",
       "published_at": "2026-08-12T05:15:20Z",
       "metrics": {
-        "stars": 10950,
+        "stars": 10952,
         "forks": 660
       }
     },
